@@ -1,0 +1,23 @@
+/*
+ * Decompiled with CFR 0.0.
+ * 
+ * Could not load the following classes:
+ *  android.view.MotionEvent
+ *  com.safedk.android.analytics.brandsafety.DetectTouchUtils
+ *  java.lang.String
+ */
+package com.applovin.mediation;
+
+import android.view.MotionEvent;
+import com.applovin.impl.mediation.debugger.ui.testmode.b;
+import com.safedk.android.analytics.brandsafety.DetectTouchUtils;
+
+public class MaxDebuggerTestModeNetworkActivity
+extends b {
+    @Override
+    public boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        DetectTouchUtils.activityOnTouch((String)"com.applovin", (MotionEvent)motionEvent);
+        return super.dispatchTouchEvent(motionEvent);
+    }
+}
+

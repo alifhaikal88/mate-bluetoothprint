@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="0x11" android:layout_gravity="0x11" android:id="false" android:layout_width="-1" android:layout_height="-1">
+	<ImageView android:id="false" android:background="res/drawable/mbridge_order_layout_list_bg.xml" android:layout_width="-1" android:layout_height="-1" android:scaleType="6" />
+	<ListView android:id="false" android:scrollbars="0x0" android:layout_width="-1" android:layout_height="-1" android:layout_margin="10dp" android:listSelector="0000" android:divider="resourceId:0x0" />
+	<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginRight="10dp">
+		<com.mbridge.msdk.dycreator.baseview.cusview.MBridgeDyImageView android:id="false" android:layout_width="25dp" android:layout_height="25dp" android:src="res/drawable-hdpi-v4/mbridge_reward_notice.png" />
+		<com.mbridge.msdk.widget.FeedBackButton android:textSize="11sp" android:textColor="ffffffff" android:gravity="0x11" android:id="false" android:paddingLeft="10dp" android:paddingRight="10dp" android:visibility="2" android:layout_width="-2" android:layout_height="25dp" android:text="feedback" android:layout_alignTop="false" android:layout_toEndOf="false" />
+		<com.mbridge.msdk.dycreator.baseview.cusview.MBridgeDyImageView android:id="false" android:layout_width="25dp" android:layout_height="25dp" android:src="res/drawable-hdpi-v4/mbridge_reward_close.png" android:layout_alignParentRight="true" android:contentDescription="closeButton" />
+		<com.mbridge.msdk.dycreator.baseview.cusview.MBridgeTextView android:textSize="12sp" android:textColor="ffffff" android:gravity="0x11" android:id="false" android:background="res/drawable/mbridge_reward_video_time_count_num_bg.xml" android:paddingLeft="10dp" android:paddingRight="10dp" android:visibility="1" android:layout_width="-2" android:layout_height="25dp" android:layout_marginLeft="5dp" android:text="you have been rewarded" android:layout_alignTop="false" android:paddingStart="10dp" android:paddingEnd="10dp" android:layout_toEndOf="false" />
+	</RelativeLayout>
+	<ImageView android:id="false" android:layout_width="50dp" android:layout_height="18dp" android:layout_margin="13dp" android:src="res/drawable-hdpi-v4/mbridge_reward_end_pager_logo.png" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

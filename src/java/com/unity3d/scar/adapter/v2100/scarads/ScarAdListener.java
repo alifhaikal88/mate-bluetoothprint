@@ -1,0 +1,19 @@
+/*
+ * Decompiled with CFR 0.0.
+ * 
+ * Could not load the following classes:
+ *  com.unity3d.scar.adapter.common.scarads.IScarLoadListener
+ *  java.lang.Object
+ */
+package com.unity3d.scar.adapter.v2100.scarads;
+
+import com.unity3d.scar.adapter.common.scarads.IScarLoadListener;
+
+public class ScarAdListener {
+    protected IScarLoadListener _loadListener;
+
+    public void setLoadListener(IScarLoadListener iScarLoadListener) {
+        this._loadListener = iScarLoadListener;
+    }
+}
+

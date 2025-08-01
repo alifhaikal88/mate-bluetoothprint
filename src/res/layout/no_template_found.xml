@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1" android:layout_margin="20dp" android:layout_centerInParent="true">
+	<LinearLayout android:orientation="1" android:layout_width="-2" android:layout_height="-2" android:layout_centerInParent="true">
+		<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2">
+			<androidx.appcompat.widget.AppCompatImageView android:layout_width="50dp" android:layout_height="50dp" android:layout_marginRight="20dp" android:src="res/drawable/shape_circle.xml" android:layout_marginEnd="20dp" app:tint="cccccc" />
+			<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+				<View android:background="cccccc" android:layout_width="-1" android:layout_height="10dp" />
+				<View android:background="cccccc" android:layout_width="-1" android:layout_height="10dp" android:layout_marginTop="10dp" />
+				<View android:background="cccccc" android:layout_width="-1" android:layout_height="10dp" android:layout_marginTop="10dp" />
+			</LinearLayout>
+		</LinearLayout>
+		<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="35dp">
+			<androidx.appcompat.widget.AppCompatImageView android:layout_width="50dp" android:layout_height="50dp" android:layout_marginRight="35dp" android:src="res/drawable/shape_circle.xml" android:layout_marginEnd="20dp" app:tint="e6e6e6" />
+			<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+				<View android:background="e6e6e6" android:layout_width="-1" android:layout_height="10dp" />
+				<View android:background="e6e6e6" android:layout_width="-1" android:layout_height="10dp" android:layout_marginTop="10dp" />
+				<View android:background="e6e6e6" android:layout_width="-1" android:layout_height="10dp" android:layout_marginTop="10dp" />
+			</LinearLayout>
+		</LinearLayout>
+	</LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="false" android:padding="10dp" android:layout_width="-1" android:layout_height="55dp">
+	<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2" android:layout_toLeftOf="false">
+		<TextView android:textAppearance="resourceId:0x7f12017f" android:textColor="263238" android:id="false" android:layout_width="-1" android:layout_height="-2" />
+		<TextView android:textColor="999999" android:id="false" android:layout_width="-1" android:layout_height="-2" />
+	</LinearLayout>
+	<androidx.appcompat.widget.AppCompatImageView android:id="false" android:background="{2:16843534}" android:layout_width="40dp" android:layout_height="40dp" android:layout_margin="5dp" android:layout_marginLeft="10dp" android:tint="263238" android:layout_toLeftOf="false" app:srcCompat="res/drawable/ic_settings.xml" />
+	<View android:id="false" android:background="cccccc" android:layout_width="1dp" android:layout_height="-1" android:layout_margin="5dp" android:layout_toLeftOf="false" android:layout_centerVertical="true" />
+	<androidx.appcompat.widget.AppCompatImageView android:id="false" android:background="{2:16843534}" android:layout_width="40dp" android:layout_height="40dp" android:layout_margin="5dp" android:layout_marginLeft="10dp" android:tint="263238" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" app:srcCompat="res/drawable/ic_copy.xml" />
+</RelativeLayout>

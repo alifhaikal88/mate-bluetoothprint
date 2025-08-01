@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:background="f2f2f2" android:layout_width="-1" android:layout_height="-1" android:layout_above="false">
+		<RelativeLayout android:gravity="0x1" android:orientation="0" android:id="false" android:background="res/drawable/custom_gradient.xml" android:layout_width="-1" android:layout_height="55dp" android:layout_centerHorizontal="true">
+			<TextView android:textSize="20sp" android:textStyle="0x1" android:textColor="ffffff" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:text="Bluetooth Print" android:layout_alignParentLeft="true" />
+		</RelativeLayout>
+		<RelativeLayout android:gravity="0x10" android:id="false" android:padding="10dp" android:visibility="2" android:clickable="true" android:layout_width="-1" android:layout_height="-2" android:layout_below="false" style="resourceId:0x7f12030e">
+			<TextView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="15dp" android:layout_marginBottom="10dp" android:layout_marginStart="15dp" />
+			<TextView android:textStyle="0x1" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:layout_below="false" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" />
+		</RelativeLayout>
+		<RelativeLayout android:orientation="1" android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="-1">
+			<include layout="res/layout/no_template_found.xml" />
+		</RelativeLayout>
+		<RelativeLayout android:layout_width="-1" android:layout_height="-1" android:layout_marginBottom="10dp" android:layout_below="false">
+			<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:layout_marginTop="5dp" android:layout_marginRight="5dp">
+				<EditText android:gravity="0x3" android:id="false" android:layout_width="-1" android:layout_height="-2" android:hint="Search" android:maxLines="1" android:maxLength="25" android:layout_toLeftOf="false" style="resourceId:0x7f120325" />
+				<androidx.appcompat.widget.AppCompatImageView android:id="false" android:clickable="true" android:layout_width="25dp" android:layout_height="25dp" android:layout_marginLeft="10dp" android:foreground="{2:16843534}" android:tint="000" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="res/drawable/ic_close.xml" />
+			</RelativeLayout>
+			<com.google.android.material.tabs.TabLayout android:id="false" android:background="resourceId:0x106000d" android:paddingLeft="25dp" android:paddingRight="25dp" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp" android:layout_below="false" app:tabBackground="resourceId:0x106000d" app:tabGravity="0" app:tabIndicator="res/drawable/shape_rounded_green.xml" app:tabIndicatorColor="8bc34a" app:tabIndicatorGravity="1" app:tabIndicatorHeight="35dp" app:tabMinWidth="100dp" app:tabMode="0" app:tabRippleColor="resourceId:0x106000d" app:tabSelectedTextColor="resourceId:0x106000b" app:tabTextAppearance="resourceId:0x7f120166" app:tabTextColor="666666" />
+			<androidx.recyclerview.widget.RecyclerView android:id="false" android:scrollbars="0x200" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-1" android:layout_margin="5dp" android:scrollingCache="true" android:divider="e6e6e6" android:dividerHeight="1dp" android:layout_below="false" />
+			<RelativeLayout android:orientation="1" android:id="false" android:padding="10dp" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginBottom="80dp" android:layout_above="false">
+				<TextView android:textSize="18sp" android:gravity="0x3" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="15dp" android:layout_marginRight="15dp" android:text="Create your first template using plus button below" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" style="resourceId:0x7f1200ed" />
+				<androidx.appcompat.widget.AppCompatImageView android:background="{2:16843534}" android:layout_width="65dp" android:layout_height="65dp" android:layout_margin="23dp" android:layout_marginLeft="10dp" android:tint="263238" android:layout_below="false" android:layout_alignParentRight="true" app:srcCompat="res/drawable/arrow_down_bold.xml" />
+			</RelativeLayout>
+			<com.google.android.material.floatingactionbutton.FloatingActionButton android:layout_gravity="0x55" android:id="false" android:padding="15dp" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="-90dp" android:layout_marginRight="33dp" android:tint="resourceId:0x106000b" android:layout_below="false" android:layout_alignParentRight="true" android:layout_marginEnd="33dp" app:backgroundTint="1976d2" app:srcCompat="res/drawable/ic_add.xml" />
+		</RelativeLayout>
+	</RelativeLayout>
+	<RelativeLayout android:gravity="0x11" android:id="false" android:background="f2f2f2" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_alignParentBottom="true">
+		<View android:id="false" android:background="37474f" android:layout_width="-1" android:layout_height="5dp" android:layout_alignParentTop="true" />
+		<androidx.cardview.widget.CardView android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_centerInParent="true" app:cardCornerRadius="2dp" app:cardElevation="2dp" app:cardUseCompatPadding="true">
+			<LinearLayout android:orientation="1" android:id="false" android:layout_width="-2" android:layout_height="-2" />
+		</androidx.cardview.widget.CardView>
+		<View android:background="37474f" android:layout_width="-1" android:layout_height="5dp" android:layout_below="false" />
+	</RelativeLayout>
+</RelativeLayout>

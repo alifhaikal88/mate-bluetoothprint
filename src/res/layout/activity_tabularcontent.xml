@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:background="f2f2f2" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:id="false" android:background="334249" android:layout_width="-1" android:layout_height="55dp">
+		<androidx.appcompat.widget.AppCompatImageButton android:id="false" android:background="{2:16843534}" android:layout_width="40dp" android:layout_height="40dp" android:layout_margin="5dp" android:tint="ffffff" android:layout_alignParentLeft="true" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_arrow_back.xml" />
+		<TextView android:textSize="18sp" android:textStyle="0x1" android:textColor="ffffff" android:ellipsize="3" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:text="Tabular Data" android:maxLines="1" android:layout_toRightOf="false" android:layout_centerVertical="true" />
+	</RelativeLayout>
+	<ScrollView android:layout_width="-1" android:layout_height="-2">
+		<HorizontalScrollView android:layout_width="-2" android:layout_height="-2">
+			<LinearLayout android:orientation="1" android:id="false" android:layout_width="-2" android:layout_height="-2" />
+		</HorizontalScrollView>
+	</ScrollView>
+	<HorizontalScrollView android:layout_width="-2" android:layout_height="-2">
+		<LinearLayout android:orientation="0" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp">
+			<Button android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="10dp" android:text="Horizontal line" />
+			<Button android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="10dp" android:text="Add Row" />
+			<Button android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="10dp" android:text="Add Column" />
+		</LinearLayout>
+	</HorizontalScrollView>
+	<CheckBox android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="10dp" android:checked="true" android:text="Add remaining characters in a row to last column of that row" />
+</LinearLayout>

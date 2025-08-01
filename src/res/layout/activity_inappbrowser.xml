@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="f2f2f2" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:orientation="0" android:id="false" android:background="334249" android:padding="5dp" android:layout_width="-1" android:layout_height="55dp" android:layout_alignParentTop="true">
+		<androidx.appcompat.widget.AppCompatImageButton android:id="false" android:background="{2:16843534}" android:layout_width="35dp" android:layout_height="35dp" android:layout_alignParentLeft="true" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_arrow_back.xml" />
+		<TextView android:textSize="20sp" android:textStyle="0x1" android:textColor="ffffff" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:text="In App Browser" android:layout_toRightOf="false" android:layout_centerVertical="true" />
+		<androidx.appcompat.widget.AppCompatImageButton android:id="false" android:background="{2:16843534}" android:layout_width="35dp" android:layout_height="35dp" android:layout_marginLeft="20dp" android:layout_marginRight="20dp" android:tint="ffffff" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_printer.xml" />
+	</RelativeLayout>
+	<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="10dp" android:layout_below="false">
+		<androidx.appcompat.widget.AppCompatImageButton android:id="false" android:background="{2:16843534}" android:layout_width="30dp" android:layout_height="30dp" android:layout_marginLeft="5dp" android:tint="37474f" android:layout_alignParentLeft="true" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_close.xml" />
+		<EditText android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:hint="Enter Website URL" android:maxLines="1" android:maxLength="155" android:layout_toLeftOf="false" android:layout_toRightOf="false" android:layout_centerVertical="true" android:inputType="0x21" style="resourceId:0x7f120333" />
+		<androidx.appcompat.widget.AppCompatImageButton android:id="false" android:background="{2:16843534}" android:layout_width="30dp" android:layout_height="30dp" android:layout_marginRight="5dp" android:tint="37474f" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="res/drawable/arrow_right_circle_outline.xml" />
+	</RelativeLayout>
+	<ProgressBar android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="12dp" android:layout_marginRight="12dp" android:indeterminate="true" android:layout_below="false" style="resourceId:0x7f12027c" />
+	<androidx.cardview.widget.CardView android:id="false" android:background="ffffff" android:layout_width="-1" android:layout_height="-1" android:layout_marginLeft="10dp" android:layout_marginTop="-10dp" android:layout_marginRight="10dp" android:layout_marginBottom="10dp" android:layout_below="false" app:cardCornerRadius="2dp" app:cardElevation="2dp" app:cardUseCompatPadding="true">
+		<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+			<WebView android:id="false" android:layout_width="-1" android:layout_height="-1" />
+		</LinearLayout>
+	</androidx.cardview.widget.CardView>
+</RelativeLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="false" android:background="res/drawable/applovin_consent_flow_gdpr_rounded_background.xml" android:layout_width="-1" android:layout_height="-1" android:elevation="10dp">
+	<ScrollView android:id="false" android:layout_width="-1" android:layout_height="-1" android:layout_marginBottom="150dp" android:elevation="10dp">
+		<LinearLayout android:gravity="0x1" android:orientation="1" android:id="false" android:layout_width="-1" android:layout_height="-2">
+			<TextView android:id="false" style="resourceId:0x7f12031d" />
+			<TextView android:id="false" android:layout_marginBottom="20dp" android:text="As explained in our Privacy Policy, with your consent, we collect certain information concerning your device, such as IP address and advertising identifiers. This data allows us and our partners to serve personalized ads and content and make improvements.
+
+Below you can choose to allow us and/or our partners to use this data for the following purposes:" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" style="resourceId:0x7f12031a" />
+			<LinearLayout android:gravity="0x10" android:orientation="0" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="-1" android:layout_height="-2" android:paddingStart="18dp" android:paddingEnd="18dp">
+				<Switch android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="16dp" android:textOn="" android:textOff="" android:minHeight="48dp" android:thumb="res/drawable/applovin_consent_flow_gdpr_flow_switch_thumb.xml" android:track="res/drawable/applovin_consent_flow_gdpr_flow_switch_track.xml" android:layout_marginEnd="16dp" />
+				<TextView android:textColorLink="000" android:layout_gravity="0x10" android:id="false" android:layout_marginRight="24dp" android:layout_marginEnd="24dp" style="resourceId:0x7f12031a" />
+			</LinearLayout>
+			<LinearLayout android:gravity="0x10" android:orientation="0" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="-1" android:layout_height="-2" android:paddingStart="18dp" android:paddingEnd="18dp">
+				<Switch android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="16dp" android:textOn="" android:textOff="" android:minHeight="48dp" android:thumb="res/drawable/applovin_consent_flow_gdpr_flow_switch_thumb.xml" android:track="res/drawable/applovin_consent_flow_gdpr_flow_switch_track.xml" android:layout_marginEnd="16dp" />
+				<TextView android:textColorLink="000" android:layout_gravity="0x10" android:id="false" android:layout_marginRight="24dp" android:layout_marginEnd="24dp" style="resourceId:0x7f12031a" />
+			</LinearLayout>
+			<LinearLayout android:gravity="0x10" android:orientation="0" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="-1" android:layout_height="-2" android:paddingStart="18dp" android:paddingEnd="18dp">
+				<Switch android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="16dp" android:textOn="" android:textOff="" android:minHeight="48dp" android:thumb="res/drawable/applovin_consent_flow_gdpr_flow_switch_thumb.xml" android:track="res/drawable/applovin_consent_flow_gdpr_flow_switch_track.xml" android:layout_marginEnd="16dp" />
+				<TextView android:textColorLink="000" android:layout_gravity="0x10" android:id="false" android:layout_marginRight="24dp" android:layout_marginEnd="24dp" style="resourceId:0x7f12031a" />
+			</LinearLayout>
+		</LinearLayout>
+	</ScrollView>
+	<LinearLayout android:layout_gravity="0x50" android:orientation="1" android:id="false" android:layout_width="-1" android:layout_height="150dp">
+		<Button android:enabled="false" android:id="false" android:layout_marginTop="8dp" android:text="Continue" android:layout_marginStart="20dp" android:layout_marginEnd="20dp" style="resourceId:0x7f12031c" />
+		<Button android:layout_gravity="0x1" android:id="false" android:layout_marginTop="8dp" android:layout_marginBottom="12dp" android:text="Learn More" style="resourceId:0x7f12031b" />
+	</LinearLayout>
+</FrameLayout>

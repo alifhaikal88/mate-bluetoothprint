@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:theme="resourceId:0x7f12002b" android:id="false" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:background="f2f2f2" android:layout_width="-1" android:layout_height="-1" android:layout_above="false">
+		<RelativeLayout android:gravity="0x1" android:orientation="0" android:id="false" android:background="37474f" android:layout_width="-1" android:layout_height="55dp" android:layout_centerHorizontal="true">
+			<TextView android:textSize="16sp" android:textStyle="0x1" android:textColor="ffffff" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:text="Thermer" android:layout_alignParentStart="true" />
+		</RelativeLayout>
+		<RelativeLayout android:gravity="0x10" android:id="false" android:padding="10dp" android:visibility="2" android:clickable="true" android:layout_width="-1" android:layout_height="-2" android:layout_below="false" style="resourceId:0x7f120314">
+			<TextView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="15dp" android:layout_marginBottom="10dp" android:layout_marginStart="15dp" />
+			<TextView android:textStyle="0x1" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:layout_below="false" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" />
+		</RelativeLayout>
+		<RelativeLayout android:id="false" android:background="e6e6e6" android:layout_width="-1" android:layout_height="-2" android:layout_below="false">
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:background="res/drawable/myicons.xml" android:padding="15dp" android:layout_width="75dp" android:layout_height="75dp" android:tint="666666" android:layout_toStartOf="false" app:srcCompat="res/drawable/receipt_text_plus.xml" />
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:background="res/drawable/myicons.xml" android:padding="15dp" android:layout_width="75dp" android:layout_height="75dp" android:tint="666666" android:layout_centerInParent="true" app:srcCompat="res/drawable/ic_image.xml" />
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:background="res/drawable/myicons.xml" android:padding="15dp" android:layout_width="75dp" android:layout_height="75dp" android:tint="666666" android:layout_toEndOf="false" app:srcCompat="res/drawable/ic_pdf.xml" />
+		</RelativeLayout>
+		<RelativeLayout android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_centerVertical="true">
+			<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="35dp" android:layout_centerVertical="true">
+				<include layout="res/layout/no_template_found.xml" />
+			</RelativeLayout>
+			<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="35dp" android:layout_centerVertical="true">
+				<include layout="res/layout/overview_help.xml" />
+			</RelativeLayout>
+		</RelativeLayout>
+		<View android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="10dp" android:layout_below="false" />
+		<RelativeLayout android:layout_width="-1" android:layout_height="-1" android:layout_marginBottom="10dp" android:layout_below="false">
+			<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:layout_marginTop="5dp" android:layout_marginRight="5dp">
+				<LinearLayout android:orientation="0" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginStart="10dp" android:layout_marginEnd="10dp">
+					<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x10" android:id="false" android:clickable="true" android:layout_width="30dp" android:layout_height="30dp" android:foreground="{2:16843534}" android:tint="000" app:srcCompat="res/drawable/ic_reoder.xml" />
+					<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x10" android:id="false" android:clickable="true" android:layout_width="30dp" android:layout_height="30dp" android:foreground="{2:16843534}" android:tint="000" android:layout_marginStart="10dp" app:srcCompat="res/drawable/ic_table.xml" />
+				</LinearLayout>
+				<EditText android:gravity="0x3" android:id="false" android:layout_width="-1" android:layout_height="-2" android:hint="Search" android:maxLines="1" android:maxLength="25" android:layout_toStartOf="false" android:layout_toEndOf="false" style="resourceId:0x7f120333" />
+				<androidx.appcompat.widget.AppCompatImageView android:id="false" android:clickable="true" android:layout_width="25dp" android:layout_height="25dp" android:layout_marginLeft="10dp" android:foreground="{2:16843534}" android:tint="000" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="res/drawable/ic_close.xml" />
+			</RelativeLayout>
+			<com.google.android.material.tabs.TabLayout android:id="false" android:background="resourceId:0x106000d" android:paddingLeft="25dp" android:paddingRight="25dp" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp" android:layout_below="false" app:tabBackground="resourceId:0x106000d" app:tabGravity="0" app:tabIndicator="res/drawable/shape_rounded_green.xml" app:tabIndicatorColor="8bc34a" app:tabIndicatorGravity="1" app:tabIndicatorHeight="35dp" app:tabMinWidth="100dp" app:tabMode="0" app:tabRippleColor="resourceId:0x106000d" app:tabSelectedTextColor="resourceId:0x106000b" app:tabTextAppearance="resourceId:0x7f120169" app:tabTextColor="666666" />
+			<androidx.recyclerview.widget.RecyclerView android:id="false" android:scrollbars="0x200" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-1" android:layout_marginTop="5dp" android:layout_marginBottom="5dp" android:scrollingCache="true" android:divider="e6e6e6" android:dividerHeight="1dp" android:layout_below="false" android:layout_marginStart="5dp" android:layout_marginEnd="5dp" />
+			<RelativeLayout android:orientation="1" android:id="false" android:padding="10dp" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginBottom="80dp">
+				<TextView android:textSize="18sp" android:gravity="0x3" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="15dp" android:layout_marginRight="15dp" android:text="Create your first receipt using plus button below" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" style="resourceId:0x7f12010f" />
+				<androidx.appcompat.widget.AppCompatImageView android:background="{2:16843534}" android:layout_width="65dp" android:layout_height="65dp" android:layout_margin="23dp" android:layout_marginLeft="10dp" android:tint="263238" android:layout_below="false" android:layout_alignParentRight="true" app:srcCompat="res/drawable/arrow_down_bold.xml" />
+			</RelativeLayout>
+		</RelativeLayout>
+	</RelativeLayout>
+	<RelativeLayout android:gravity="0x11" android:id="false" android:background="f2f2f2" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_alignParentBottom="true">
+		<View android:id="false" android:background="cfd8dc" android:layout_width="-1" android:layout_height="5dp" android:layout_alignParentTop="true" />
+		<androidx.cardview.widget.CardView android:id="false" android:layout_width="-1" android:layout_height="120dp" android:layout_centerInParent="true" app:cardCornerRadius="2dp" app:cardElevation="2dp" app:cardUseCompatPadding="true">
+			<RelativeLayout android:gravity="0x11" android:layout_gravity="0x11" android:orientation="1" android:id="false" android:background="f2f2f2" android:layout_width="-1" android:layout_height="-1">
+				<TextView android:textSize="18sp" android:textStyle="0x1" android:textColor="37474f" android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="Advertisement" android:layout_centerInParent="true" />
+			</RelativeLayout>
+		</androidx.cardview.widget.CardView>
+		<View android:background="cfd8dc" android:layout_width="-1" android:layout_height="5dp" android:layout_below="false" />
+	</RelativeLayout>
+	<View android:id="false" android:background="4d000" android:visibility="2" android:clickable="true" android:layout_width="-1" android:layout_height="-1" />
+	<com.google.android.material.floatingactionbutton.FloatingActionButton android:id="false" android:visibility="2" android:clickable="true" android:layout_width="-2" android:layout_height="-2" android:layout_margin="25dp" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" app:backgroundTint="37474f" app:elevation="3dp" app:fabSize="0" app:layout_anchorGravity="0x800055" app:rippleColor="resourceId:0x106000b" app:srcCompat="res/drawable/ic_add.xml" app:tint="resourceId:0x106000b" />
+	<com.google.android.material.card.MaterialCardView android:id="false" android:visibility="2" android:layout_width="240dp" android:layout_height="-2" android:layout_margin="25dp" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" app:cardBackgroundColor="resourceId:0x106000b" app:cardCornerRadius="2dp" app:cardElevation="3dp">
+		<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+			<com.balysv.materialripple.MaterialRippleLayout android:id="false" android:background="fbfbfc" android:focusable="true" android:layout_width="-1" android:layout_height="{2:16843499}" style="resourceId:0x7f12012f">
+				<RelativeLayout android:gravity="0x10" android:padding="5dp" android:layout_width="-1" android:layout_height="-1">
+					<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="35dp" android:layout_height="35dp" android:tint="546e7a" android:layout_marginStart="10dp" app:srcCompat="res/drawable/ic_pdf.xml" />
+					<TextView android:textColor="000" android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="PDF" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+				</RelativeLayout>
+			</com.balysv.materialripple.MaterialRippleLayout>
+			<com.balysv.materialripple.MaterialRippleLayout android:id="false" android:background="fbfbfc" android:focusable="true" android:layout_width="-1" android:layout_height="{2:16843499}" style="resourceId:0x7f12012f">
+				<RelativeLayout android:gravity="0x10" android:padding="5dp" android:layout_width="-1" android:layout_height="-1">
+					<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="35dp" android:layout_height="35dp" android:tint="546e7a" android:layout_marginStart="10dp" app:srcCompat="res/drawable/ic_camera.xml" />
+					<TextView android:textColor="000" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+				</RelativeLayout>
+			</com.balysv.materialripple.MaterialRippleLayout>
+			<com.balysv.materialripple.MaterialRippleLayout android:id="false" android:background="fbfbfc" android:focusable="true" android:layout_width="-1" android:layout_height="{2:16843499}" style="resourceId:0x7f12012f">
+				<RelativeLayout android:gravity="0x10" android:padding="5dp" android:layout_width="-1" android:layout_height="-1">
+					<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="35dp" android:layout_height="35dp" android:tint="546e7a" android:layout_marginStart="10dp" app:srcCompat="res/drawable/ic_image.xml" />
+					<TextView android:textColor="000" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+				</RelativeLayout>
+			</com.balysv.materialripple.MaterialRippleLayout>
+			<com.balysv.materialripple.MaterialRippleLayout android:id="false" android:background="fbfbfc" android:focusable="true" android:layout_width="-1" android:layout_height="{2:16843499}" style="resourceId:0x7f12012f">
+				<RelativeLayout android:gravity="0x10" android:padding="5dp" android:layout_width="-1" android:layout_height="-1">
+					<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="35dp" android:layout_height="35dp" android:tint="546e7a" android:layout_marginStart="10dp" app:srcCompat="res/drawable/ic_receipt.xml" />
+					<TextView android:textColor="000" android:layout_width="-2" android:layout_height="-2" android:text="Receipt" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+					<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="35dp" android:layout_height="35dp" android:tint="666666" android:layout_marginEnd="10dp" android:layout_alignParentEnd="true" app:srcCompat="res/drawable/ic_edit.xml" />
+				</RelativeLayout>
+			</com.balysv.materialripple.MaterialRippleLayout>
+		</LinearLayout>
+	</com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

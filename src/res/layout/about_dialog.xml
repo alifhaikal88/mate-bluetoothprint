@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="res/drawable/dialog_background.xml" android:padding="5dp" android:scrollbars="0x200" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:layout_marginTop="20dp" android:layout_marginRight="5dp" android:layout_marginBottom="20dp">
+	<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+		<RelativeLayout android:layout_width="-1" android:layout_height="-2">
+			<TextView android:textStyle="0x1" android:textColor="000" android:id="false" android:layout_width="-1" android:layout_height="-2" android:text="About" android:maxLines="1" android:layout_toLeftOf="false" style="resourceId:0x7f12010f" />
+			<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x10" android:id="false" android:background="{2:16843534}" android:layout_width="35dp" android:layout_height="35dp" android:layout_margin="5dp" android:tint="37474f" android:layout_alignParentRight="true" app:srcCompat="res/drawable/ic_close.xml" />
+		</RelativeLayout>
+		<TextView android:textColor="000" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" />
+		<TextView android:textColor="094ff" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="10dp" />
+		<TextView android:textColor="094ff" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="10dp" />
+	</LinearLayout>
+</ScrollView>

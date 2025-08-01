@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:background="ffffff" android:layout_width="-1" android:layout_height="-1" android:layout_margin="15dp">
+	<LinearLayout android:orientation="0" android:paddingLeft="5dp" android:paddingTop="10dp" android:paddingRight="5dp" android:paddingBottom="10dp" android:layout_width="-1" android:layout_height="-2">
+		<View android:layout_width="35dp" android:layout_height="0dp" />
+		<LinearLayout android:layout_gravity="0x10" android:orientation="1" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+			<TextView android:textAppearance="resourceId:0x7f120051" android:textSize="22sp" android:textStyle="0x1" android:textColor="09688" android:id="false" android:layout_width="-2" android:layout_height="-1" android:text="Term of Services" app:fontFamily="serif" />
+			<TextView android:textAppearance="resourceId:0x7f12003c" android:textStyle="0x2" android:textColor="80cbc4" android:id="false" android:layout_width="-2" android:layout_height="-1" app:fontFamily="serif" />
+		</LinearLayout>
+		<ImageButton android:id="false" android:background="{2:2130969361}" android:layout_width="{2:2130968580}" android:layout_height="{2:2130968580}" android:tint="666666" app:srcCompat="res/drawable/ic_close.xml" />
+	</LinearLayout>
+	<View android:background="b2dfdb" android:layout_width="-1" android:layout_height="1dp" />
+	<androidx.core.widget.NestedScrollView android:scrollbars="0x200" android:layout_width="-1" android:layout_height="0dp" android:layout_weight="{4:1065353216}">
+		<LinearLayout android:orientation="1" android:padding="20dp" android:layout_width="-1" android:layout_height="-1">
+			<WebView android:textAppearance="resourceId:0x7f120168" android:textColor="666666" android:gravity="0x10" android:id="false" android:layout_width="-1" android:layout_height="-2" android:lineSpacingExtra="3dp" app:fontFamily="serif" />
+		</LinearLayout>
+	</androidx.core.widget.NestedScrollView>
+	<View android:background="b2dfdb" android:layout_width="-1" android:layout_height="1dp" />
+	<LinearLayout android:orientation="0" android:id="false" android:paddingLeft="20dp" android:paddingTop="10dp" android:paddingRight="20dp" android:paddingBottom="10dp" android:layout_width="-1" android:layout_height="-2">
+		<Button android:textStyle="0x1" android:textColor="resourceId:0x106000b" android:id="false" android:background="res/drawable/btn_rect_teal.xml" android:layout_width="0dp" android:layout_height="-2" android:text="Accept" android:layout_weight="{4:1065353216}" android:textAllCaps="false" app:fontFamily="serif" style="resourceId:0x7f12010a" />
+		<View android:layout_width="35dp" android:layout_height="0dp" />
+		<Button android:textStyle="0x1" android:textColor="09688" android:id="false" android:background="res/drawable/btn_rect_teal_outline.xml" android:layout_width="0dp" android:layout_height="-2" android:text="Decline" android:layout_weight="{4:1065353216}" android:textAllCaps="false" app:fontFamily="serif" style="resourceId:0x7f12010a" />
+	</LinearLayout>
+</LinearLayout>

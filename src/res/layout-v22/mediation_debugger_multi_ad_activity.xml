@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:background="efeff4" android:layout_width="-1" android:layout_height="-1">
+	<FrameLayout android:layout_gravity="0x1" android:id="false" android:background="resourceId:0x106000b" android:layout_width="-2" android:layout_height="-2" />
+	<RelativeLayout android:layout_width="-1" android:layout_height="0dp" android:layout_weight="{4:1065353216}">
+		<FrameLayout android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_centerInParent="true">
+			<FrameLayout android:id="false" android:background="resourceId:0x106000b" android:layout_width="300dp" android:layout_height="250dp" android:layout_centerInParent="true" />
+			<FrameLayout android:id="false" android:background="resourceId:0x106000b" android:layout_width="300dp" android:layout_height="250dp" android:layout_centerInParent="true" />
+		</FrameLayout>
+		<LinearLayout android:gravity="0x11" android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_below="false" android:layout_alignParentBottom="true">
+			<Button android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="MREC" />
+			<Button android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="Native" />
+		</LinearLayout>
+	</RelativeLayout>
+	<LinearLayout android:orientation="1" android:id="false" android:background="resourceId:0x106000b" android:paddingLeft="8dp" android:paddingTop="4dp" android:paddingRight="8dp" android:paddingBottom="4dp" android:layout_width="-1" android:layout_height="-2" android:paddingHorizontal="8dp" android:paddingVertical="4dp">
+		<RelativeLayout android:orientation="0" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:layout_marginVertical="4dp">
+			<com.applovin.impl.mediation.debugger.ui.testmode.AdControlButton android:id="false" android:layout_width="70dp" android:layout_height="40dp" />
+			<TextView android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="8dp" android:text="Banner" android:layout_toRightOf="false" android:layout_centerInParent="true" android:layout_marginStart="8dp" android:layout_toEndOf="false" />
+		</RelativeLayout>
+		<RelativeLayout android:orientation="0" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:layout_marginVertical="4dp">
+			<com.applovin.impl.mediation.debugger.ui.testmode.AdControlButton android:id="false" android:layout_width="70dp" android:layout_height="40dp" />
+			<TextView android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="8dp" android:text="MREC" android:layout_toRightOf="false" android:layout_centerInParent="true" android:layout_marginStart="8dp" android:layout_toEndOf="false" />
+		</RelativeLayout>
+		<RelativeLayout android:orientation="0" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:layout_marginVertical="4dp">
+			<com.applovin.impl.mediation.debugger.ui.testmode.AdControlButton android:id="false" android:layout_width="70dp" android:layout_height="40dp" />
+			<TextView android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="8dp" android:text="Interstitial" android:layout_toRightOf="false" android:layout_centerInParent="true" android:layout_marginStart="8dp" android:layout_toEndOf="false" />
+		</RelativeLayout>
+		<RelativeLayout android:orientation="0" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:layout_marginVertical="4dp">
+			<com.applovin.impl.mediation.debugger.ui.testmode.AdControlButton android:id="false" android:layout_width="70dp" android:layout_height="40dp" />
+			<TextView android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="8dp" android:text="App Open" android:layout_toRightOf="false" android:layout_centerInParent="true" android:layout_marginStart="8dp" android:layout_toEndOf="false" />
+		</RelativeLayout>
+		<RelativeLayout android:orientation="0" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:layout_marginVertical="4dp">
+			<com.applovin.impl.mediation.debugger.ui.testmode.AdControlButton android:id="false" android:layout_width="70dp" android:layout_height="40dp" />
+			<TextView android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="8dp" android:text="Rewarded Interstitial" android:layout_toRightOf="false" android:layout_centerInParent="true" android:layout_marginStart="8dp" android:layout_toEndOf="false" />
+		</RelativeLayout>
+		<RelativeLayout android:orientation="0" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:layout_marginVertical="4dp">
+			<com.applovin.impl.mediation.debugger.ui.testmode.AdControlButton android:id="false" android:layout_width="70dp" android:layout_height="40dp" />
+			<TextView android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="8dp" android:text="Rewarded" android:layout_toRightOf="false" android:layout_centerInParent="true" android:layout_marginStart="8dp" android:layout_toEndOf="false" />
+		</RelativeLayout>
+		<RelativeLayout android:orientation="0" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:layout_marginVertical="4dp">
+			<com.applovin.impl.mediation.debugger.ui.testmode.AdControlButton android:id="false" android:layout_width="70dp" android:layout_height="40dp" />
+			<TextView android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="8dp" android:text="Native" android:layout_toRightOf="false" android:layout_centerInParent="true" android:layout_marginStart="8dp" android:layout_toEndOf="false" />
+		</RelativeLayout>
+	</LinearLayout>
+</LinearLayout>

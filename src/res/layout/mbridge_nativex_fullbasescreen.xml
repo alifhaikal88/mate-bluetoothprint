@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:id="false" android:background="0000" android:layout_width="-1" android:layout_height="-1" android:layout_centerInParent="true">
+		<RelativeLayout android:id="false" android:background="ff000" android:layout_width="-2" android:layout_height="-2" android:layout_centerInParent="true" />
+	</RelativeLayout>
+	<RelativeLayout android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+		<ImageView android:id="false" android:layout_width="30dp" android:layout_height="30dp" android:src="res/drawable-hdpi-v4/mbridge_nativex_close.png" android:scaleType="1" android:contentDescription="closeButton" />
+	</RelativeLayout>
+	<ProgressBar android:id="false" android:visibility="2" android:layout_width="60dp" android:layout_height="60dp" android:layout_centerInParent="true" style="{2:16842874}" />
+	<FrameLayout android:id="false" android:background="res/drawable/mbridge_nativex_fullview_background.xml" android:layout_width="-1" android:layout_height="45dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true">
+		<LinearLayout android:orientation="0" android:id="false" android:background="0000" android:layout_width="-1" android:layout_height="45dp" />
+		<RelativeLayout android:layout_width="-1" android:layout_height="45dp">
+			<TextView android:textSize="22sp" android:textColor="ffffff" android:gravity="0x11" android:id="false" android:layout_width="-1" android:layout_height="45dp" android:text="Install" android:lineSpacingExtra="10dp" />
+		</RelativeLayout>
+	</FrameLayout>
+</RelativeLayout>

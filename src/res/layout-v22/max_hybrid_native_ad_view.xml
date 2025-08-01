@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:background="resourceId:0x106000b" android:layout_width="-1" android:layout_height="-1">
+	<FrameLayout android:id="false" android:layout_width="0dp" android:layout_height="0dp" android:layout_centerInParent="true" />
+	<FrameLayout android:id="false" android:layout_width="-1" android:layout_height="-1" android:layout_above="false" />
+	<FrameLayout android:id="false" android:layout_width="20dp" android:layout_height="20dp" android:layout_above="false" android:layout_alignParentLeft="true" android:layout_alignParentStart="true" />
+	<FrameLayout android:id="false" android:layout_width="64dp" android:layout_height="64dp" android:layout_centerInParent="true">
+		<ImageView android:id="false" android:layout_width="-1" android:layout_height="-1" android:scaleType="3" android:adjustViewBounds="true" />
+	</FrameLayout>
+	<TextView android:textColor="resourceId:0x106000c" android:id="false" android:layout_marginLeft="8dp" android:layout_marginTop="20dp" android:layout_marginRight="8dp" android:layout_marginBottom="20dp" android:layout_below="false" android:layout_centerHorizontal="true" android:layout_marginHorizontal="8dp" android:layout_marginVertical="20dp" style="resourceId:0x7f12032e" />
+	<TextView android:textColor="resourceId:0x1060000" android:id="false" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_marginBottom="20dp" android:layout_below="false" android:layout_centerHorizontal="true" android:layout_marginHorizontal="8dp" style="resourceId:0x7f12032d" />
+	<TextView android:textColor="resourceId:0x1060000" android:id="false" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_below="false" android:layout_centerHorizontal="true" android:layout_marginHorizontal="8dp" style="resourceId:0x7f12032d" />
+	<Button android:textSize="15sp" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="8dp" android:singleLine="false" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="resourceId:0x7f120325" />
+</RelativeLayout>

@@ -1,0 +1,267 @@
+/*
+ * Decompiled with CFR 0.0.
+ * 
+ * Could not load the following classes:
+ *  android.content.Context
+ *  android.util.AttributeSet
+ *  android.view.MotionEvent
+ *  android.view.View
+ *  android.view.ViewGroup
+ *  android.view.ViewGroup$LayoutParams
+ *  android.widget.LinearLayout
+ *  android.widget.LinearLayout$LayoutParams
+ *  com.mbridge.msdk.dycreator.a.b
+ *  com.mbridge.msdk.dycreator.a.c
+ *  com.mbridge.msdk.dycreator.baseview.cusview.MBridgeSegmentsProgressBar
+ *  com.mbridge.msdk.foundation.entity.CampaignEx
+ *  com.mbridge.msdk.foundation.same.report.s
+ *  com.mbridge.msdk.foundation.same.report.s$a
+ *  com.safedk.android.analytics.brandsafety.DetectTouchUtils
+ *  java.lang.Boolean
+ *  java.lang.Exception
+ *  java.lang.NoSuchFieldError
+ *  java.lang.Object
+ *  java.lang.String
+ *  java.util.HashMap
+ *  java.util.Map
+ */
+package com.mbridge.msdk.dycreator.baseview.extview;
+
+import android.content.Context;
+import android.util.AttributeSet;
+import android.view.MotionEvent;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.LinearLayout;
+import com.mbridge.msdk.dycreator.a.b;
+import com.mbridge.msdk.dycreator.baseview.cusview.MBridgeSegmentsProgressBar;
+import com.mbridge.msdk.dycreator.baseview.inter.InterBase;
+import com.mbridge.msdk.dycreator.e.c;
+import com.mbridge.msdk.foundation.entity.CampaignEx;
+import com.mbridge.msdk.foundation.same.report.s;
+import com.safedk.android.analytics.brandsafety.DetectTouchUtils;
+import java.util.HashMap;
+import java.util.Map;
+
+public class MBExtMBridgeSegmentsProgressBar
+extends MBridgeSegmentsProgressBar
+implements InterBase {
+    private Map<String, String> a;
+    private Map<String, Boolean> b;
+    private String c = "";
+
+    public MBExtMBridgeSegmentsProgressBar(Context context) {
+        super(context);
+    }
+
+    public MBExtMBridgeSegmentsProgressBar(Context context, AttributeSet attributeSet) {
+        super(context);
+        try {
+            this.a = c.a(context, attributeSet);
+            this.setAttributeSet(attributeSet);
+            this.setLayoutParams((ViewGroup.LayoutParams)this.generateLayoutParams(attributeSet));
+            c.a(this.a, (View)this);
+            return;
+        }
+        catch (Exception exception) {
+            exception.printStackTrace();
+            return;
+        }
+    }
+
+    public MBExtMBridgeSegmentsProgressBar(Context context, AttributeSet attributeSet, int n2) {
+        super(context, attributeSet, n2);
+    }
+
+    public boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        DetectTouchUtils.viewOnTouch((String)"com.mintegral.msdk", (View)this, (MotionEvent)motionEvent);
+        return super.dispatchTouchEvent(motionEvent);
+    }
+
+    public LinearLayout.LayoutParams generateLayoutParams(AttributeSet attributeSet) {
+        LinearLayout.LayoutParams layoutParams = this.generateDefaultLayoutParams();
+        HashMap hashMap = b.a().b();
+        int n2 = attributeSet.getAttributeCount();
+        block14 : for (int i2 = 0; i2 < n2; ++i2) {
+            com.mbridge.msdk.dycreator.a.c c2 = (com.mbridge.msdk.dycreator.a.c)hashMap.get((Object)attributeSet.getAttributeName(i2));
+            if (c2 == null) continue;
+            switch (1.a[c2.ordinal()]) {
+                default: {
+                    continue block14;
+                }
+                case 17: {
+                    layoutParams.gravity = b.a().c(attributeSet.getAttributeValue(i2));
+                    continue block14;
+                }
+                case 16: {
+                    layoutParams.bottomMargin = b.a().b(attributeSet.getAttributeValue(i2));
+                    continue block14;
+                }
+                case 15: {
+                    layoutParams.topMargin = b.a().b(attributeSet.getAttributeValue(i2));
+                    continue block14;
+                }
+                case 14: {
+                    layoutParams.rightMargin = b.a().b(attributeSet.getAttributeValue(i2));
+                    continue block14;
+                }
+                case 13: {
+                    layoutParams.leftMargin = b.a().b(attributeSet.getAttributeValue(i2));
+                    continue block14;
+                }
+                case 12: {
+                    int n3;
+                    layoutParams.bottomMargin = n3 = b.a().b(attributeSet.getAttributeValue(i2));
+                    layoutParams.leftMargin = n3;
+                    layoutParams.rightMargin = n3;
+                    layoutParams.topMargin = n3;
+                    continue block14;
+                }
+                case 11: {
+                    this.setGravity(b.a().c(attributeSet.getAttributeValue(i2)));
+                    continue block14;
+                }
+                case 10: {
+                    layoutParams.weight = attributeSet.getAttributeFloatValue(i2, 0.0f);
+                    continue block14;
+                }
+                case 9: {
+                    layoutParams.gravity = 16;
+                    continue block14;
+                }
+                case 8: {
+                    layoutParams.gravity = 1;
+                    continue block14;
+                }
+                case 7: {
+                    String string = attributeSet.getAttributeValue(i2);
+                    if (!string.startsWith("f") && !string.startsWith("m")) {
+                        if (string.startsWith("wrap")) {
+                            layoutParams.height = -2;
+                            continue block14;
+                        }
+                        layoutParams.height = b.a().b(string);
+                        continue block14;
+                    }
+                    layoutParams.height = -1;
+                    continue block14;
+                }
+                case 6: {
+                    String string = attributeSet.getAttributeValue(i2);
+                    if (!string.startsWith("f") && !string.startsWith("m")) {
+                        if (string.startsWith("wrap")) {
+                            layoutParams.width = -2;
+                            continue block14;
+                        }
+                        layoutParams.width = b.a().b(string);
+                        continue block14;
+                    }
+                    layoutParams.width = -1;
+                }
+            }
+        }
+        return layoutParams;
+    }
+
+    @Override
+    public String getActionDes() {
+        Map<String, String> map = this.a;
+        if (map != null && map.containsKey((Object)"mbridgeAction")) {
+            return (String)this.a.get((Object)"mbridgeAction");
+        }
+        return "";
+    }
+
+    @Override
+    public String getBindDataDes() {
+        Map<String, String> map = this.a;
+        if (map != null && map.containsKey((Object)"mbridgeData")) {
+            return (String)this.a.get((Object)"mbridgeData");
+        }
+        return "";
+    }
+
+    @Override
+    public String getEffectDes() {
+        Map<String, String> map = this.a;
+        if (map != null && map.containsKey((Object)"mbridgeEffect")) {
+            return (String)this.a.get((Object)"mbridgeEffect");
+        }
+        return "";
+    }
+
+    @Override
+    public String getReportDes() {
+        Map<String, String> map = this.a;
+        if (map != null && map.containsKey((Object)"mbridgeReport")) {
+            return (String)this.a.get((Object)"mbridgeReport");
+        }
+        return "";
+    }
+
+    @Override
+    public String getStrategyDes() {
+        Map<String, String> map = this.a;
+        if (map != null && map.containsKey((Object)"mbridgeStrategy")) {
+            return (String)this.a.get((Object)"mbridgeStrategy");
+        }
+        return "";
+    }
+
+    protected void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        Map<String, Boolean> map = this.b;
+        if (map != null && map.containsKey((Object)"mbridgeAttached") && ((Boolean)this.b.get((Object)"mbridgeAttached")).booleanValue()) {
+            new s.a("mbridgeAttached").a().a(this.c);
+        }
+    }
+
+    protected void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        Map<String, Boolean> map = this.b;
+        if (map != null && map.containsKey((Object)"mbridgeDetached") && ((Boolean)this.b.get((Object)"mbridgeDetached")).booleanValue()) {
+            new s.a("mbridgeDetached").a().a(this.c);
+        }
+    }
+
+    protected void onMeasure(int n2, int n3) {
+        if (!true) {
+            this.setMeasuredDimension(0, 0);
+            return;
+        }
+        super.onMeasure(n2, n3);
+    }
+
+    /*
+     * Exception decompiling
+     */
+    public void setAttributeSet(AttributeSet var1) {
+        // This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
+        // org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl227 : IINC : trying to set 1 previously set to 0
+        // org.benf.cfr.reader.b.a.a.g.a(Op02WithProcessedDataAndRefs.java:203)
+        // org.benf.cfr.reader.b.a.a.g.a(Op02WithProcessedDataAndRefs.java:1489)
+        // org.benf.cfr.reader.b.f.a(CodeAnalyser.java:308)
+        // org.benf.cfr.reader.b.f.a(CodeAnalyser.java:182)
+        // org.benf.cfr.reader.b.f.a(CodeAnalyser.java:127)
+        // org.benf.cfr.reader.entities.attributes.f.c(AttributeCode.java:96)
+        // org.benf.cfr.reader.entities.g.p(Method.java:396)
+        // org.benf.cfr.reader.entities.d.e(ClassFile.java:890)
+        // org.benf.cfr.reader.entities.d.b(ClassFile.java:792)
+        // org.benf.cfr.reader.b.a(Driver.java:128)
+        // org.benf.cfr.reader.a.a(CfrDriverImpl.java:63)
+        // com.njlabs.showjava.decompilers.JavaExtractionWorker.decompileWithCFR(JavaExtractionWorker.kt:61)
+        // com.njlabs.showjava.decompilers.JavaExtractionWorker.doWork(JavaExtractionWorker.kt:130)
+        // com.njlabs.showjava.decompilers.BaseDecompiler.withAttempt(BaseDecompiler.kt:108)
+        // com.njlabs.showjava.workers.DecompilerWorker$b.run(DecompilerWorker.kt:118)
+        // java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+        // java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+        // java.lang.Thread.run(Thread.java:929)
+        throw new IllegalStateException("Decompilation failed");
+    }
+
+    @Override
+    public void setDynamicReport(String string, CampaignEx campaignEx) {
+    }
+
+}
+

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="res/drawable/$mute_to_unmute__0.xml">
+	<target android:name="strike_thru_path" android:animation="res/drawable/$mute_to_unmute__1.xml" />
+	<target android:name="strike_thru_mask" android:animation="res/drawable/$mute_to_unmute__2.xml" />
+	<target android:name="left_corner_mask" android:animation="res/drawable/$mute_to_unmute__3.xml" />
+	<target android:name="right_corner_mask" android:animation="res/drawable/$mute_to_unmute__4.xml" />
+</animated-vector>

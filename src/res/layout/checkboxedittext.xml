@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:background="res/drawable/dialog_background.xml" android:layout_width="-1" android:layout_height="-2" android:fillViewport="true">
+	<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+		<RelativeLayout android:layout_width="-1" android:layout_height="-2">
+			<TextView android:gravity="0x11" android:id="false" android:layout_width="-1" android:layout_height="-2" android:text="Title" style="resourceId:0x7f12010f" />
+		</RelativeLayout>
+		<TextView android:textColor="000" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="10dp" android:text="TextView" />
+		<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2">
+			<CheckBox android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="5dp" android:text="CheckBox" style="resourceId:0x7f120332" />
+			<EditText android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="5dp" android:ems="5" android:maxLength="2" android:inputType="0x2" style="resourceId:0x7f120333" />
+		</LinearLayout>
+		<LinearLayout android:orientation="0" android:padding="10dp" android:layout_width="-1" android:layout_height="-2" android:weightSum="{4:1073741824}">
+			<Button android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginRight="5dp" android:text="Ok" android:layout_weight="{4:1065353216}" />
+			<Button android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:text="Cancel" android:layout_weight="{4:1065353216}" />
+		</LinearLayout>
+	</LinearLayout>
+</ScrollView>

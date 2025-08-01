@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:background="res/drawable/dialog_background.xml" android:layout_width="-1" android:layout_height="-2" android:layout_margin="15dp">
+	<RelativeLayout android:id="false" android:background="263238" android:layout_width="-1" android:layout_height="50dp">
+		<TextView android:textSize="18sp" android:textStyle="0x1" android:textColor="fbfbfc" android:id="false" android:padding="5dp" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="5dp" android:text="Select" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:textAllCaps="true" style="resourceId:0x7f12010f" />
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="-2" android:layout_height="-2" android:foreground="{2:16843534}" android:tint="fbfbfc" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_close.xml" />
+	</RelativeLayout>
+	<RelativeLayout android:padding="10dp" android:layout_width="-1" android:layout_height="-2">
+		<TextView android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="5dp" android:text="Desc" android:layout_alignParentLeft="true" />
+		<RadioGroup android:orientation="0" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="7dp" android:layout_below="false" android:layout_alignParentRight="true">
+			<RadioButton android:textColor="000" android:id="false" android:layout_width="-2" android:layout_height="-2" android:checked="true" android:button="res/drawable/my_radio.xml" android:text=" Left" />
+			<RadioButton android:textColor="000" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:button="res/drawable/my_radio.xml" android:text=" Center" />
+		</RadioGroup>
+	</RelativeLayout>
+	<TextView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:text="Desc" android:layout_alignParentLeft="true" />
+	<RelativeLayout android:padding="10dp" android:layout_width="-1" android:layout_height="-2">
+		<TextView android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="5dp" android:text="Desc" android:layout_alignParentLeft="true" />
+		<Button android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="5dp" android:text="Cancel" android:layout_weight="{4:1065353216}" android:layout_alignParentRight="true" />
+	</RelativeLayout>
+	<RelativeLayout android:padding="10dp" android:layout_width="-1" android:layout_height="-2">
+		<TextView android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="5dp" android:text="Desc" android:layout_alignParentLeft="true" />
+		<Button android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="5dp" android:text="Cancel" android:layout_weight="{4:1065353216}" android:layout_alignParentRight="true" />
+	</RelativeLayout>
+</LinearLayout>

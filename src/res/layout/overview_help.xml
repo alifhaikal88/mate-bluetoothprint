@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-2" android:layout_margin="20dp" android:layout_centerInParent="true">
+	<TextView android:textSize="16sp" android:textStyle="0x1" android:id="false" android:layout_width="-1" android:layout_height="-2" android:text="How to print any content in several ways on your Bluetooth / USB thermal printer?" />
+	<RelativeLayout android:id="false" android:visibility="2" android:layout_width="-2" android:layout_height="-1" android:layout_marginTop="10dp">
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="55dp" android:layout_height="55dp" android:tint="000" app:srcCompat="res/drawable/ocr.xml" />
+		<TextView android:layout_width="-1" android:layout_height="-2" android:text="Share any transaction receipt to the app from your device or select your receipt using image or PDF icon above. Perform Text OCR, crop or rotate if required, modify entries as per your needs and print your receipt in clean and clear format" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+	</RelativeLayout>
+	<RelativeLayout android:layout_width="-2" android:layout_height="-1" android:layout_marginTop="15dp">
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="55dp" android:layout_height="55dp" android:tint="000" app:srcCompat="res/drawable/ic_receipt.xml" />
+		<TextView android:id="false" android:layout_width="-1" android:layout_height="-2" android:text="Create a receipt using receipt icon above. A receipt consists of several entries like text, image, horizontal line, PDF, tabular content etc. Arrange entries in any order of your choice to print" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+	</RelativeLayout>
+	<RelativeLayout android:id="false" android:layout_width="-2" android:layout_height="-1" android:layout_marginTop="10dp">
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="55dp" android:layout_height="55dp" android:tint="000" app:srcCompat="res/drawable/ic_share.xml" />
+		<TextView android:id="false" android:layout_width="-1" android:layout_height="-2" android:text="Share any text, image, PDF, notepad file to the app; Alternatively, use above image or PDF icons to select the file" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+	</RelativeLayout>
+	<RelativeLayout android:layout_width="-2" android:layout_height="-1" android:layout_marginTop="10dp">
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="55dp" android:layout_height="55dp" android:tint="000" app:srcCompat="res/drawable/ic_web.xml" />
+		<TextView android:layout_width="-1" android:layout_height="-2" android:text="Make printing from your web app provided that you install small code into your webpage. (See instructions in Browser Print section)" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+	</RelativeLayout>
+	<RelativeLayout android:layout_width="-2" android:layout_height="-1" android:layout_marginTop="10dp">
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="55dp" android:layout_height="55dp" android:tint="000" app:srcCompat="res/drawable/android.xml" />
+		<TextView android:layout_width="-1" android:layout_height="-2" android:text="Make printing from your Android app. Send intent with required content and formats. (See instructions in Intent Print section)" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+	</RelativeLayout>
+	<RelativeLayout android:layout_width="-2" android:layout_height="-1" android:layout_marginTop="10dp">
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="55dp" android:layout_height="55dp" android:tint="000" app:srcCompat="res/drawable/search_web.xml" />
+		<TextView android:layout_width="-1" android:layout_height="-2" android:text="Open website URL in In App Browser and print the webpage instantly" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+	</RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="f2f2f2" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:orientation="0" android:id="false" android:background="334249" android:layout_width="-1" android:layout_height="55dp" android:layout_alignParentTop="true">
+		<androidx.appcompat.widget.AppCompatImageButton android:layout_gravity="0x10" android:id="false" android:background="{2:16843534}" android:layout_width="35dp" android:layout_height="35dp" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_arrow_back.xml" />
+		<TextView android:textSize="16sp" android:textStyle="0x1" android:textColor="ffffff" android:id="false" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:text="Short Codes" android:layout_toRightOf="false" android:layout_centerVertical="true" />
+		<Button android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="10dp" android:text="How to use" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+	</RelativeLayout>
+	<ScrollView android:layout_width="-1" android:layout_height="-1" android:fillViewport="true" android:layout_below="false">
+		<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+			<RelativeLayout android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="15dp" android:layout_marginTop="5dp">
+				<CheckBox android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="Enable" style="resourceId:0x7f120332" />
+				<TextView android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="15dp" android:layout_alignParentRight="true" />
+			</RelativeLayout>
+			<RelativeLayout android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="20dp" android:layout_marginTop="10dp" android:layout_marginRight="20dp">
+				<androidx.appcompat.widget.AppCompatImageButton android:id="false" android:background="{2:16843534}" android:layout_width="-2" android:layout_height="-2" android:tint="666666" android:layout_centerVertical="true" android:layout_marginStart="10dp" android:layout_marginEnd="10dp" app:srcCompat="res/drawable/ic_more_vert.xml" />
+				<View android:background="cccccc" android:layout_width="-1" android:layout_height="1dp" android:layout_centerVertical="true" android:layout_toStartOf="false" android:layout_toEndOf="false" />
+				<TextView android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:text="RUN TIME" android:layout_centerInParent="true" style="resourceId:0x7f120110" />
+				<View android:background="cccccc" android:layout_width="-1" android:layout_height="1dp" android:layout_centerVertical="true" android:layout_toStartOf="false" android:layout_toEndOf="false" android:layout_alignParentEnd="true" />
+			</RelativeLayout>
+			<RelativeLayout android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+				<TextView android:layout_width="-2" android:layout_height="-2" android:text="TEXT" android:layout_centerVertical="true" android:layout_marginStart="20dp" style="resourceId:0x7f120110" />
+				<Button android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="15dp" android:text="Add" android:layout_alignParentEnd="true" style="resourceId:0x7f120313" />
+			</RelativeLayout>
+			<androidx.cardview.widget.CardView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="15dp" android:layout_marginTop="10dp" android:layout_marginRight="15dp" app:cardCornerRadius="2dp" app:cardElevation="2dp" app:cardUseCompatPadding="true">
+				<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+					<CheckBox android:id="false" android:paddingLeft="5dp" android:layout_width="-1" android:layout_height="-2" android:layout_margin="5dp" />
+					<CheckBox android:id="false" android:paddingLeft="5dp" android:layout_width="-1" android:layout_height="-2" android:layout_margin="5dp" />
+					<LinearLayout android:orientation="1" android:id="false" android:background="ffffff" android:layout_width="-1" android:layout_height="-2" />
+				</LinearLayout>
+			</androidx.cardview.widget.CardView>
+			<RelativeLayout android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+				<TextView android:layout_width="-2" android:layout_height="-2" android:text="AMOUNT" android:layout_centerVertical="true" android:layout_marginStart="20dp" style="resourceId:0x7f120110" />
+				<Button android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="15dp" android:text="Add" android:layout_alignParentEnd="true" style="resourceId:0x7f120313" />
+			</RelativeLayout>
+			<androidx.cardview.widget.CardView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="15dp" android:layout_marginTop="10dp" android:layout_marginRight="15dp" android:layout_marginBottom="10dp" app:cardCornerRadius="2dp" app:cardElevation="2dp" app:cardUseCompatPadding="true">
+				<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+					<CheckBox android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="5dp" android:paddingStart="5dp" />
+					<CheckBox android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="5dp" android:paddingStart="5dp" />
+					<LinearLayout android:orientation="1" android:id="false" android:background="ffffff" android:layout_width="-1" android:layout_height="-2" />
+				</LinearLayout>
+			</androidx.cardview.widget.CardView>
+			<RelativeLayout android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+				<TextView android:layout_width="-2" android:layout_height="-2" android:text="CALCULATED AMOUNT" android:layout_centerVertical="true" android:layout_marginStart="20dp" style="resourceId:0x7f120110" />
+				<Button android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="Add" android:layout_alignParentRight="true" android:layout_marginEnd="15dp" android:layout_alignParentEnd="true" style="resourceId:0x7f120313" />
+			</RelativeLayout>
+			<androidx.cardview.widget.CardView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="15dp" android:layout_marginRight="15dp" android:layout_marginBottom="10dp" app:cardCornerRadius="2dp" app:cardElevation="2dp" app:cardUseCompatPadding="true">
+				<LinearLayout android:orientation="1" android:id="false" android:background="ffffff" android:layout_width="-1" android:layout_height="-2" />
+			</androidx.cardview.widget.CardView>
+			<RelativeLayout android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="20dp" android:layout_marginTop="10dp" android:layout_marginRight="20dp">
+				<View android:background="cccccc" android:layout_width="-1" android:layout_height="1dp" android:layout_toLeftOf="false" android:layout_centerVertical="true" />
+				<TextView android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:text="PREDEFINED" android:layout_centerInParent="true" style="resourceId:0x7f120110" />
+				<View android:background="cccccc" android:layout_width="-1" android:layout_height="1dp" android:layout_toRightOf="false" android:layout_centerVertical="true" />
+			</RelativeLayout>
+			<androidx.cardview.widget.CardView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="15dp" android:layout_marginTop="10dp" android:layout_marginRight="15dp" android:layout_marginBottom="15dp" app:cardCornerRadius="2dp" app:cardElevation="2dp" app:cardUseCompatPadding="true">
+				<LinearLayout android:orientation="1" android:id="false" android:background="ffffff" android:layout_width="-1" android:layout_height="-2" />
+			</androidx.cardview.widget.CardView>
+		</LinearLayout>
+	</ScrollView>
+</RelativeLayout>

@@ -1,0 +1,26 @@
+/*
+ * Decompiled with CFR 0.0.
+ * 
+ * Could not load the following classes:
+ *  java.lang.Object
+ */
+package com.bytedance.sdk.openadsdk.core.nativeexpress;
+
+public interface l {
+    public void a();
+
+    public void a(int var1);
+
+    public void a(boolean var1);
+
+    public void b();
+
+    public void b(int var1);
+
+    public long c();
+
+    public int d();
+
+    public void e();
+}
+

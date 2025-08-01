@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-2">
+	<TableLayout android:theme="resourceId:0x7f120009" android:layout_width="-1" android:layout_height="-2">
+		<TableRow android:layout_width="-1" android:layout_height="-2" android:layout_margin="5dp" android:weightSum="{4:1077936128}">
+			<LinearLayout android:orientation="1" android:paddingBottom="8dp" android:layout_width="-1" android:layout_height="-2" android:layout_weight="{4:1065353216}" android:paddingStart="8dp" android:paddingEnd="8dp">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="35dp" android:layout_height="35dp" android:tint="666666" app:srcCompat="res/drawable/advertisements_off.xml" />
+				<TextView android:gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="No Advertisements" />
+			</LinearLayout>
+			<LinearLayout android:orientation="1" android:paddingBottom="8dp" android:layout_width="-1" android:layout_height="-2" android:layout_weight="{4:1065353216}" android:paddingStart="8dp" android:paddingEnd="8dp">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="35dp" android:layout_height="35dp" android:tint="666666" app:srcCompat="res/drawable/ocr.xml" />
+				<TextView android:gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Text OCR" android:layout_marginStart="10dp" android:layout_marginEnd="10dp" />
+			</LinearLayout>
+			<LinearLayout android:orientation="1" android:paddingBottom="8dp" android:layout_width="-1" android:layout_height="-2" android:layout_weight="{4:1065353216}" android:paddingStart="8dp" android:paddingEnd="8dp">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="35dp" android:layout_height="35dp" android:tint="666666" app:srcCompat="res/drawable/message_bulleted_off.xml" />
+				<TextView android:gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="No Message on Print" />
+			</LinearLayout>
+		</TableRow>
+		<TableRow android:layout_width="-1" android:layout_height="-2" android:layout_margin="5dp" android:weightSum="{4:1077936128}">
+			<LinearLayout android:orientation="1" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="35dp" android:layout_height="35dp" android:tint="666666" app:srcCompat="res/drawable/ic_printer.xml" />
+				<TextView android:gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Unlimited Prints" />
+			</LinearLayout>
+			<LinearLayout android:orientation="1" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="35dp" android:layout_height="35dp" android:tint="666666" app:srcCompat="res/drawable/cloud_print.xml" />
+				<TextView android:gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Sync Backup to Cloud" />
+			</LinearLayout>
+			<LinearLayout android:orientation="1" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="35dp" android:layout_height="35dp" android:tint="666666" app:srcCompat="res/drawable/ic_code.xml" />
+				<TextView android:gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Unlimited Short Codes" />
+			</LinearLayout>
+		</TableRow>
+		<TableRow android:layout_width="-1" android:layout_height="-2" android:layout_margin="5dp" android:weightSum="{4:1077936128}">
+			<LinearLayout android:orientation="1" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="35dp" android:layout_height="35dp" android:tint="666666" app:srcCompat="res/drawable/format_font.xml" />
+				<TextView android:gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Unlimited Fonts" />
+			</LinearLayout>
+			<LinearLayout android:orientation="1" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="35dp" android:layout_height="35dp" android:tint="666666" app:srcCompat="res/drawable/ic_receipt.xml" />
+				<TextView android:gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Unlimited Receipts" />
+			</LinearLayout>
+			<LinearLayout android:orientation="1" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="35dp" android:layout_height="35dp" android:tint="666666" app:srcCompat="res/drawable/receipt_text_send.xml" />
+				<TextView android:gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Shared Receipt" />
+			</LinearLayout>
+		</TableRow>
+		<TableRow android:layout_width="-1" android:layout_height="-2" android:layout_margin="5dp" android:weightSum="{4:1077936128}">
+			<LinearLayout android:orientation="1" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="35dp" android:layout_height="35dp" android:tint="666666" app:srcCompat="res/drawable/ic_image_filter.xml" />
+				<TextView android:gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Image Effects" />
+			</LinearLayout>
+			<LinearLayout android:orientation="1" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="35dp" android:layout_height="35dp" android:tint="666666" app:srcCompat="res/drawable/quality_high.xml" />
+				<TextView android:gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="High-Quality Print" />
+			</LinearLayout>
+			<LinearLayout android:orientation="1" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="35dp" android:layout_height="35dp" android:tint="666666" app:srcCompat="res/drawable/backup_restore.xml" />
+				<TextView android:gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Import and Export Backup" />
+			</LinearLayout>
+		</TableRow>
+	</TableLayout>
+</ScrollView>

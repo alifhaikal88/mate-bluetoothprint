@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+	<item android:drawable="res/drawable/progressbar_background.xml" />
+	<item>
+		<clip android:drawable="res/drawable/progressbar_progress.xml" />
+	</item>
+</layer-list>

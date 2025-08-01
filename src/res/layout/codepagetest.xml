@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:background="res/drawable/dialog_background.xml" android:padding="5dp" android:scrollbars="0x200" android:layout_width="-1" android:layout_height="-2">
+	<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+		<RelativeLayout android:layout_width="-1" android:layout_height="-2">
+			<TextView android:textStyle="0x1" android:textColor="000" android:gravity="0x11" android:id="false" android:layout_width="-1" android:layout_height="-2" android:text="Title" android:layout_centerInParent="true" style="resourceId:0x7f12010f" />
+		</RelativeLayout>
+		<TextView android:textColor="000" android:id="false" android:layout_width="-1" android:layout_height="-1" android:layout_margin="10dp" android:text="TextView" />
+		<RadioGroup android:orientation="1" android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_margin="8dp" />
+		<TextView android:textColor="ffffff" android:gravity="0x11" android:layout_gravity="0x11" android:id="false" android:background="000" android:padding="5dp" android:layout_width="-1" android:layout_height="-1" android:layout_margin="7dp" android:text="TextView" />
+		<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="5dp" android:layout_marginBottom="5dp" android:weightSum="{4:1073741824}">
+			<Button android:id="false" android:padding="8dp" android:layout_width="-1" android:layout_height="-2" android:layout_marginRight="5dp" android:text="Ok" android:layout_weight="{4:1065353216}" />
+			<Button android:id="false" android:padding="8dp" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:text="Cancel" android:layout_weight="{4:1065353216}" />
+		</LinearLayout>
+	</LinearLayout>
+</ScrollView>

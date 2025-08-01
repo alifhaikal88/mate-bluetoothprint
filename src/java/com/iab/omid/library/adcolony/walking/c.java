@@ -1,0 +1,36 @@
+/*
+ * Decompiled with CFR 0.0.
+ * 
+ * Could not load the following classes:
+ *  java.lang.Enum
+ *  java.lang.Object
+ *  java.lang.String
+ */
+package com.iab.omid.library.adcolony.walking;
+
+public final class c
+extends Enum<c> {
+    public static final /* enum */ c a;
+    public static final /* enum */ c b;
+    public static final /* enum */ c c;
+    private static final /* synthetic */ c[] d;
+
+    static {
+        c c2;
+        c c3;
+        c c4;
+        a = c4 = new c();
+        b = c3 = new c();
+        c = c2 = new c();
+        d = new c[]{c4, c3, c2};
+    }
+
+    public static c valueOf(String string2) {
+        return (c)Enum.valueOf(c.class, (String)string2);
+    }
+
+    public static c[] values() {
+        return (c[])d.clone();
+    }
+}
+

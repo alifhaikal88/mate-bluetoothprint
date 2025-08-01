@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-2" app:cardBackgroundColor="resourceId:0x106000b" app:cardCornerRadius="7dp" app:cardElevation="3dp" app:cardUseCompatPadding="true">
+	<LinearLayout android:orientation="1" android:background="ffffff" android:padding="10dp" android:layout_width="-1" android:layout_height="-1">
+		<TextView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="5dp" />
+		<androidx.recyclerview.widget.RecyclerView android:id="false" android:layout_width="-1" android:layout_height="-1" android:divider="res/drawable/divider.xml" />
+	</LinearLayout>
+</androidx.cardview.widget.CardView>

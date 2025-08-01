@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:background="resourceId:0x106000d" android:layout_width="-1" android:layout_height="-2">
+	<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="-1" android:layout_height="-1" android:layout_marginStart="16dp" android:layout_marginEnd="16dp">
+		<TextView android:textAppearance="resourceId:0x7f120173" android:gravity="0x11" android:id="false" android:visibility="2" android:layout_width="-2" android:layout_height="{2:2130968580}" android:layout_marginLeft="8dp" android:text="Close" android:layout_marginStart="8dp" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" />
+		<View android:id="false" android:background="resourceId:0x106000b" android:visibility="2" android:layout_width="-1" android:layout_height="2px" app:layout_constraintTop_toBottomOf="false" />
+		<androidx.recyclerview.widget.RecyclerView android:id="false" android:layout_width="0dp" android:layout_height="-2" android:layout_margin="8dp" app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="false" />
+		<TextView android:textAppearance="resourceId:0x7f120173" android:gravity="0x11" android:visibility="2" android:layout_width="-2" android:layout_height="{2:2130968580}" android:layout_marginRight="8dp" android:text="Done" android:layout_marginEnd="8dp" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0" />
+	</androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

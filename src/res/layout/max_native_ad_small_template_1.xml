@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="0" android:background="resourceId:0x106000b" android:layout_width="-1" android:layout_height="-2" android:baselineAligned="false" android:minWidth="360dp" android:minHeight="120dp">
+	<FrameLayout android:layout_gravity="0x10" android:id="false" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1051361018}" />
+	<RelativeLayout android:layout_width="0dp" android:layout_height="-1" android:layout_weight="{4:1056964608}">
+		<LinearLayout android:orientation="0" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="8dp" android:layout_marginTop="8dp" android:layout_marginRight="8dp" android:layout_toLeftOf="false" android:layout_alignParentTop="true" android:layout_toStartOf="false">
+			<TextView style="resourceId:0x7f12032c" />
+			<TextView android:id="false" style="resourceId:0x7f12032e" />
+		</LinearLayout>
+		<FrameLayout android:id="false" android:layout_width="-2" android:layout_height="20dp" android:layout_marginTop="2dp" android:layout_marginRight="2dp" android:minWidth="20dp" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_marginEnd="2dp" android:layout_alignParentEnd="true" />
+		<LinearLayout android:orientation="1" android:id="false" android:layout_width="-1" android:layout_height="44dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_below="false">
+			<FrameLayout android:id="false" android:layout_width="-2" android:layout_height="12dp" />
+			<TextView android:id="false" style="resourceId:0x7f12032d" />
+			<TextView android:id="false" style="resourceId:0x7f12032d" />
+		</LinearLayout>
+		<Button android:textSize="15sp" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="8dp" android:singleLine="false" android:layout_below="false" android:layout_alignParentBottom="true" style="resourceId:0x7f120325" />
+	</RelativeLayout>
+</LinearLayout>

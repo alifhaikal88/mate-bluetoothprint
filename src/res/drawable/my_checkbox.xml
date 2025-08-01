@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+	<item android:state_checked="false" android:drawable="res/drawable/check.xml" />
+	<item android:state_checked="true" android:drawable="res/drawable/check_fill.xml" />
+	<item android:drawable="res/drawable/check.xml" />
+	<padding android:left="5dp" />
+	<padding android:right="5dp" />
+</selector>

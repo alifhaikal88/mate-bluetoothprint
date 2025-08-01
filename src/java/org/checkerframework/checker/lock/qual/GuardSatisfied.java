@@ -1,0 +1,36 @@
+/*
+ * Decompiled with CFR 0.0.
+ * 
+ * Could not load the following classes:
+ *  java.lang.Object
+ *  java.lang.annotation.Annotation
+ *  java.lang.annotation.Documented
+ *  java.lang.annotation.ElementType
+ *  java.lang.annotation.Retention
+ *  java.lang.annotation.RetentionPolicy
+ *  java.lang.annotation.Target
+ *  org.checkerframework.framework.qual.SubtypeOf
+ *  org.checkerframework.framework.qual.TargetLocations
+ *  org.checkerframework.framework.qual.TypeUseLocation
+ */
+package org.checkerframework.checker.lock.qual;
+
+import java.lang.annotation.Annotation;
+import java.lang.annotation.Documented;
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+import org.checkerframework.framework.qual.SubtypeOf;
+import org.checkerframework.framework.qual.TargetLocations;
+import org.checkerframework.framework.qual.TypeUseLocation;
+
+@Documented
+@Retention(value=RetentionPolicy.RUNTIME)
+@Target(value={ElementType.TYPE_USE})
+@SubtypeOf(value={"Lorg/checkerframework/checker/lock/qual/GuardedByUnknown;"})
+@TargetLocations(value={TypeUseLocation.RECEIVER, TypeUseLocation.PARAMETER, TypeUseLocation.RETURN})
+public @interface GuardSatisfied {
+    public int value() default -1;
+}
+

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:theme="resourceId:0x7f12002b" android:orientation="1" android:background="res/drawable/dialog_background.xml" android:layout_width="-1" android:layout_height="-1" android:layout_marginTop="10dp" android:layout_marginBottom="10dp">
+	<RelativeLayout android:paddingTop="5dp" android:paddingBottom="5dp" android:layout_width="-1" android:layout_height="-2">
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginLeft="10dp" android:foreground="{2:16843534}" android:tint="000" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_close.xml" />
+		<TextView android:textStyle="0x1" android:textColor="000" android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="Select a code to copy" android:layout_centerInParent="true" style="resourceId:0x7f12010f" />
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginRight="10dp" android:foreground="{2:16843534}" android:tint="000" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="res/drawable/ic_settings.xml" />
+	</RelativeLayout>
+	<GridView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="15dp" android:layout_marginTop="10dp" android:layout_marginRight="15dp" android:layout_marginBottom="10dp" android:numColumns="2" />
+</LinearLayout>

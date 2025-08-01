@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android" android:oneshot="false">
+	<item android:duration="150" android:drawable="res/drawable-hdpi-v4/mbridge_nativex_sound1.png" />
+	<item android:duration="150" android:drawable="res/drawable-hdpi-v4/mbridge_nativex_sound2.png" />
+	<item android:duration="150" android:drawable="res/drawable-hdpi-v4/mbridge_nativex_sound3.png" />
+	<item android:duration="150" android:drawable="res/drawable-hdpi-v4/mbridge_nativex_sound4.png" />
+	<item android:duration="150" android:drawable="res/drawable-hdpi-v4/mbridge_nativex_sound5.png" />
+	<item android:duration="150" android:drawable="res/drawable-hdpi-v4/mbridge_nativex_sound6.png" />
+	<item android:duration="150" android:drawable="res/drawable-hdpi-v4/mbridge_nativex_sound7.png" />
+	<item android:duration="150" android:drawable="res/drawable-hdpi-v4/mbridge_nativex_sound8.png" />
+</animation-list>

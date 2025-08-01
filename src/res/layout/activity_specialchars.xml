@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:background="f2f2f2" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:orientation="0" android:id="false" android:background="334249" android:layout_width="-1" android:layout_height="55dp">
+		<androidx.appcompat.widget.AppCompatImageButton android:layout_gravity="0x10" android:id="false" android:background="{2:16843534}" android:layout_width="35dp" android:layout_height="35dp" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_arrow_back.xml" />
+		<TextView android:textSize="16sp" android:textStyle="0x1" android:textColor="ffffff" android:id="false" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_toRightOf="false" android:layout_centerVertical="true" />
+	</RelativeLayout>
+	<ScrollView android:layout_width="-1" android:layout_height="-1">
+		<LinearLayout android:orientation="1" android:background="res/drawable/dialog_background.xml" android:padding="10dp" android:layout_width="-1" android:layout_height="-2">
+			<TextView android:textColor="000" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="5dp" />
+			<RadioGroup android:orientation="1" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="7dp">
+				<RadioButton android:textColor="000" android:id="false" android:layout_width="-1" android:layout_height="-2" android:checked="true" android:button="res/drawable/my_radio.xml" android:text=" None" />
+				<RadioButton android:textColor="000" android:gravity="0x30" android:id="false" android:layout_width="-1" android:layout_height="-2" android:button="res/drawable/my_radio.xml" android:text="Option 1" />
+				<RelativeLayout android:id="false" android:background="cecece" android:layout_width="-1" android:layout_height="-2">
+					<EditText android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="5dp" android:hint="#" android:ems="3" android:maxLength="3" android:inputType="0x2" style="resourceId:0x7f120333" />
+					<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="40dp" android:layout_height="40dp" android:src="res/drawable/arrow_down_bold.xml" android:tint="37474f" android:layout_toEndOf="false" />
+					<TextView android:textColor="000" android:gravity="0x10" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="2dp" android:text="Desc" android:layout_toRightOf="false" />
+				</RelativeLayout>
+				<RadioButton android:textColor="000" android:gravity="0x30" android:id="false" android:layout_width="-1" android:layout_height="-2" android:button="res/drawable/my_radio.xml" android:text="Option 2" />
+				<RadioButton android:textColor="000" android:gravity="0x30" android:id="false" android:layout_width="-1" android:layout_height="-2" android:button="res/drawable/my_radio.xml" android:text="Option 3" />
+			</RadioGroup>
+			<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:layout_marginRight="5dp">
+				<EditText android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="5dp" android:ems="5" android:maxLength="2" android:layout_alignParentLeft="true" android:inputType="0x2" style="resourceId:0x7f120333" />
+				<EditText android:layout_gravity="0x5" android:id="false" android:paddingLeft="5dp" android:paddingRight="5dp" android:focusable="false" android:clickable="false" android:layout_width="-2" android:layout_height="-2" android:minHeight="40dp" android:text="Select" android:cursorVisible="false" android:layout_alignParentRight="true" style="resourceId:0x7f120333" />
+			</RelativeLayout>
+			<CheckBox android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="10dp" style="resourceId:0x7f120332" />
+		</LinearLayout>
+	</ScrollView>
+</LinearLayout>

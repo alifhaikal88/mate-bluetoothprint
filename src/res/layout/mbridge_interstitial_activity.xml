@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="ffffff" android:layout_width="-1" android:layout_height="-1">
+	<com.mbridge.msdk.mbsignalcommon.windvane.WindVaneWebView android:id="false" android:layout_width="-1" android:layout_height="-1" />
+	<ProgressBar android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_centerInParent="true" style="{2:16842874}" />
+	<ImageView android:id="false" android:layout_width="25dp" android:layout_height="25dp" android:layout_margin="10dp" android:src="res/drawable-hdpi-v4/mbridge_interstitial_close.png" android:scaleType="7" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

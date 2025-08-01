@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:theme="resourceId:0x7f12002b" android:background="res/drawable/dialog_background.xml" android:padding="10dp" android:scrollbars="0x200" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:layout_marginTop="20dp" android:layout_marginRight="5dp" android:layout_marginBottom="20dp">
+	<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+		<TextView android:textSize="20sp" android:textStyle="0x1" android:textColor="000" android:gravity="0x11" android:layout_width="-1" android:layout_height="-2" android:text="Text OCR" />
+		<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="2dp">
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="45dp" android:layout_height="45dp" android:tint="66bb6a" app:srcCompat="res/drawable/ic_done.xml" />
+			<TextView android:textSize="16sp" android:layout_width="-1" android:layout_height="-2" android:text="Default" android:layout_centerVertical="true" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+		</RelativeLayout>
+		<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="2dp">
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:visibility="1" android:layout_width="45dp" android:layout_height="45dp" android:tint="66bb6a" app:srcCompat="res/drawable/ic_done.xml" />
+			<TextView android:textSize="16sp" android:layout_width="-1" android:layout_height="-2" android:text="Chinese" android:layout_centerVertical="true" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+		</RelativeLayout>
+		<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="2dp">
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:visibility="1" android:layout_width="45dp" android:layout_height="45dp" android:tint="66bb6a" app:srcCompat="res/drawable/ic_done.xml" />
+			<TextView android:textSize="16sp" android:layout_width="-1" android:layout_height="-2" android:text="Devanagari" android:layout_centerVertical="true" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+		</RelativeLayout>
+		<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="2dp">
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:visibility="1" android:layout_width="45dp" android:layout_height="45dp" android:tint="66bb6a" app:srcCompat="res/drawable/ic_done.xml" />
+			<TextView android:textSize="16sp" android:layout_width="-1" android:layout_height="-2" android:text="Japanese" android:layout_centerVertical="true" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+		</RelativeLayout>
+		<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="2dp">
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:visibility="1" android:layout_width="45dp" android:layout_height="45dp" android:tint="66bb6a" app:srcCompat="res/drawable/ic_done.xml" />
+			<TextView android:textSize="16sp" android:layout_width="-2" android:layout_height="-2" android:text="Korean" android:layout_centerVertical="true" android:layout_marginStart="10dp" android:layout_toEndOf="false" />
+		</RelativeLayout>
+		<RadioGroup android:orientation="0" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="5dp">
+			<RadioButton android:id="false" android:layout_width="-2" android:layout_height="-2" android:checked="true" android:text="Rich" />
+			<RadioButton android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="Plain" />
+		</RadioGroup>
+		<RelativeLayout android:padding="5dp" android:layout_width="-1" android:layout_height="-2">
+			<TextView android:textSize="12sp" android:id="false" android:layout_width="-1" android:layout_height="-2" />
+			<Button android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_below="false" android:layout_centerHorizontal="true" android:layout_marginStart="25dp" android:layout_marginEnd="25dp" />
+		</RelativeLayout>
+		<Button android:id="false" android:layout_width="-1" android:layout_height="-2" android:text="Process" />
+	</LinearLayout>
+</ScrollView>

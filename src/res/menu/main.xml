@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+	<group android:id="false" android:checkableBehavior="2">
+		<item android:icon="res/drawable/ic_cart_variant.xml" android:id="false" android:title="PRO" app:itemIconTint="66bb6a" />
+		<item android:icon="res/drawable/ic_settings.xml" android:id="false" android:title="Settings" />
+		<item android:icon="res/drawable/receipt_text_plus.xml" android:id="false" android:title="Shared Receipt" />
+	</group>
+	<group android:id="false" android:checkableBehavior="2">
+		<item android:icon="res/drawable/ic_chart_bar.xml" android:id="false" android:title="Stats" />
+		<item android:icon="res/drawable/ic_receipt.xml" android:id="false" android:title="Free Billing App" />
+		<item android:icon="res/drawable/ic_pdf.xml" android:id="false" android:title="Free PDF App" />
+	</group>
+	<group android:id="false" android:checkableBehavior="0">
+		<item android:icon="res/drawable/ic_printer.xml" android:id="false" android:title="Buy Printer" />
+		<item android:icon="res/drawable/ic_star.xml" android:id="false" android:title="Rate App" />
+		<item android:icon="res/drawable/ic_share.xml" android:id="false" android:title="Share App" />
+	</group>
+	<group android:id="false" android:checkableBehavior="0">
+		<item android:icon="res/drawable/printer_check.xml" android:id="false" android:title="Intent Print" />
+		<item android:icon="res/drawable/cloud_print.xml" android:id="false" android:title="Website/Browser Print" />
+		<item android:icon="res/drawable/ic_printer_eye.xml" android:id="false" android:title="Developer Help" />
+	</group>
+	<group android:id="false" android:checkableBehavior="0">
+		<item android:icon="res/drawable/ic_translate.xml" android:id="false" android:title="Language" />
+		<item android:icon="res/drawable/ic_web.xml" android:id="false" android:title="In App Browser" />
+	</group>
+	<group android:id="false" android:checkableBehavior="0">
+		<item android:icon="res/drawable/ic_database_import.xml" android:id="false" android:title="Import Backup" />
+		<item android:icon="res/drawable/ic_database_export.xml" android:id="false" android:title="Export Backup" />
+	</group>
+	<group android:id="false" android:checkableBehavior="0">
+		<item android:icon="res/drawable/ic_email.xml" android:id="false" android:title="Contact" />
+		<item android:icon="res/drawable/ic_information.xml" android:id="false" android:title="About" />
+	</group>
+	<group android:id="false" android:checkableBehavior="0">
+		<item android:id="false" android:title="Terms Of Service" />
+		<item android:id="false" android:title="Privacy" />
+	</group>
+</menu>

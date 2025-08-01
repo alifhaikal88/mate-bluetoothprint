@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:background="res/drawable/applovin_consent_flow_gdpr_rounded_background.xml" android:layout_width="-1" android:layout_height="-1">
+	<ScrollView android:id="false" android:layout_width="-1" android:layout_height="-1" android:layout_marginBottom="150dp">
+		<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+			<TextView android:id="false" android:text="Are you sure?" style="resourceId:0x7f12031d" />
+			<ImageView android:layout_gravity="0x1" android:layout_width="100dp" android:layout_height="100dp" android:layout_marginBottom="20dp" android:src="res/drawable-anydpi-v21/applovin_ic_warning_outline.xml" />
+			<TextView android:id="false" android:layout_marginBottom="20dp" android:text="Allowing us and/or our partners to use this data for personalized ads and content and other purposes, as described in our Privacy Policy:
+
+• Gives you a more personalized experience, ads, and content
+
+• Helps support product improvements and developments
+
+• Allows you to participate in promotions" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" style="resourceId:0x7f12031a" />
+		</LinearLayout>
+	</ScrollView>
+	<LinearLayout android:gravity="0x1" android:layout_gravity="0x50" android:orientation="1" android:id="false" android:layout_width="-1" android:layout_height="150dp">
+		<Button android:id="false" android:layout_marginTop="8dp" android:text="Back" android:layout_marginStart="20dp" android:layout_marginEnd="20dp" style="resourceId:0x7f12031c" />
+		<Button android:id="false" android:layout_marginTop="8dp" android:layout_marginBottom="12dp" android:text="I understand and confirm" style="resourceId:0x7f12031b" />
+	</LinearLayout>
+</FrameLayout>

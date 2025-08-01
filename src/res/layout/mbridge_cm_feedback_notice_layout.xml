@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:background="ff000" android:layout_width="-2" android:layout_height="-2">
+	<TextView android:textColor="ffffffff" android:gravity="0x11" android:layout_gravity="0x11" android:layout_width="-2" android:layout_height="-2" android:layout_margin="10dp" android:text="Thanks for your feedback" />
+</LinearLayout>

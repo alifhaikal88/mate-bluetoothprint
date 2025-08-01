@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:background="ffffff" android:layout_width="-2" android:layout_height="-2">
+	<LinearLayout android:gravity="0x11" android:orientation="0" android:background="resourceId:0x106000d" android:layout_width="-1" android:layout_height="252dp">
+		<LinearLayout android:layout_gravity="0x11" android:orientation="1" android:background="resourceId:0x106000d" android:layout_width="-2" android:layout_height="-1">
+			<include layout="res/layout/mdtp_date_picker_header_view.xml" />
+			<include layout="res/layout/mdtp_date_picker_selected_date.xml" />
+		</LinearLayout>
+		<include layout="res/layout/mdtp_date_picker_view_animator.xml" />
+	</LinearLayout>
+	<include layout="res/layout/mdtp_done_button.xml" />
+</LinearLayout>

@@ -1,0 +1,93 @@
+/*
+ * Decompiled with CFR 0.0.
+ * 
+ * Could not load the following classes:
+ *  com.google.protobuf.GeneratedMessageLite
+ *  com.google.protobuf.GeneratedMessageLite$Builder
+ *  dalvik.annotation.SourceDebugExtension
+ *  gateway.v1.DynamicDeviceInfoOuterClass
+ *  gateway.v1.DynamicDeviceInfoOuterClass$DynamicDeviceInfo
+ *  gateway.v1.StaticDeviceInfoOuterClass
+ *  gateway.v1.StaticDeviceInfoOuterClass$StaticDeviceInfo
+ *  java.lang.Object
+ *  java.lang.String
+ *  kotlin.Metadata
+ *  kotlin.Unit
+ *  kotlin.jvm.functions.Function1
+ *  kotlin.jvm.internal.Intrinsics
+ */
+package gateway.v1;
+
+import com.google.protobuf.GeneratedMessageLite;
+import dalvik.annotation.SourceDebugExtension;
+import gateway.v1.AdDataRefreshRequestKt;
+import gateway.v1.AdDataRefreshRequestOuterClass;
+import gateway.v1.CampaignStateOuterClass;
+import gateway.v1.DynamicDeviceInfoOuterClass;
+import gateway.v1.SessionCountersOuterClass;
+import gateway.v1.StaticDeviceInfoOuterClass;
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.Intrinsics;
+
+/*
+ * Illegal identifiers - consider using --renameillegalidents true
+ */
+@SourceDebugExtension(value="SMAP\nAdDataRefreshRequestKt.kt\nKotlin\n*S Kotlin\n*F\n+ 1 AdDataRefreshRequestKt.kt\ngateway/v1/AdDataRefreshRequestKtKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,235:1\n1#2:236\n*E\n")
+@Metadata(d1={"\u0000@\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\u001a*\u0010\u0011\u001a\u00020\u00122\u0017\u0010\u0013\u001a\u0013\u0012\u0004\u0012\u00020\u0015\u0012\u0004\u0012\u00020\u00160\u0014\u00a2\u0006\u0002\b\u0017H\u0087\b\u00f8\u0001\u0000\u00a2\u0006\u0002\b\u0018\u001a)\u0010\u0019\u001a\u00020\u0012*\u00020\u00122\u0017\u0010\u0013\u001a\u0013\u0012\u0004\u0012\u00020\u0015\u0012\u0004\u0012\u00020\u00160\u0014\u00a2\u0006\u0002\b\u0017H\u0086\b\u00f8\u0001\u0000\"\u0017\u0010\u0000\u001a\u0004\u0018\u00010\u0001*\u00020\u00028F\u00a2\u0006\u0006\u001a\u0004\b\u0003\u0010\u0004\"\u0017\u0010\u0005\u001a\u0004\u0018\u00010\u0006*\u00020\u00028F\u00a2\u0006\u0006\u001a\u0004\b\u0007\u0010\b\"\u0017\u0010\t\u001a\u0004\u0018\u00010\n*\u00020\u00028F\u00a2\u0006\u0006\u001a\u0004\b\u000b\u0010\f\"\u0017\u0010\r\u001a\u0004\u0018\u00010\u000e*\u00020\u00028F\u00a2\u0006\u0006\u001a\u0004\b\u000f\u0010\u0010\u0082\u0002\u0007\n\u0005\b\u009920\u0001\u00a8\u0006\u001a"}, d2={"campaignStateOrNull", "Lgateway/v1/CampaignStateOuterClass$CampaignState;", "Lgateway/v1/AdDataRefreshRequestOuterClass$AdDataRefreshRequestOrBuilder;", "getCampaignStateOrNull", "(Lgateway/v1/AdDataRefreshRequestOuterClass$AdDataRefreshRequestOrBuilder;)Lgateway/v1/CampaignStateOuterClass$CampaignState;", "dynamicDeviceInfoOrNull", "Lgateway/v1/DynamicDeviceInfoOuterClass$DynamicDeviceInfo;", "getDynamicDeviceInfoOrNull", "(Lgateway/v1/AdDataRefreshRequestOuterClass$AdDataRefreshRequestOrBuilder;)Lgateway/v1/DynamicDeviceInfoOuterClass$DynamicDeviceInfo;", "sessionCountersOrNull", "Lgateway/v1/SessionCountersOuterClass$SessionCounters;", "getSessionCountersOrNull", "(Lgateway/v1/AdDataRefreshRequestOuterClass$AdDataRefreshRequestOrBuilder;)Lgateway/v1/SessionCountersOuterClass$SessionCounters;", "staticDeviceInfoOrNull", "Lgateway/v1/StaticDeviceInfoOuterClass$StaticDeviceInfo;", "getStaticDeviceInfoOrNull", "(Lgateway/v1/AdDataRefreshRequestOuterClass$AdDataRefreshRequestOrBuilder;)Lgateway/v1/StaticDeviceInfoOuterClass$StaticDeviceInfo;", "adDataRefreshRequest", "Lgateway/v1/AdDataRefreshRequestOuterClass$AdDataRefreshRequest;", "block", "Lkotlin/Function1;", "Lgateway/v1/AdDataRefreshRequestKt$Dsl;", "", "Lkotlin/ExtensionFunctionType;", "-initializeadDataRefreshRequest", "copy", "unity-ads_release"}, k=2, mv={1, 8, 0}, xi=48)
+public final class AdDataRefreshRequestKtKt {
+    public static final AdDataRefreshRequestOuterClass.AdDataRefreshRequest -initializeadDataRefreshRequest(Function1<? super AdDataRefreshRequestKt.Dsl, Unit> function1) {
+        Intrinsics.checkNotNullParameter(function1, (String)"block");
+        AdDataRefreshRequestKt.Dsl.Companion companion = AdDataRefreshRequestKt.Dsl.Companion;
+        AdDataRefreshRequestOuterClass.AdDataRefreshRequest.Builder builder = AdDataRefreshRequestOuterClass.AdDataRefreshRequest.newBuilder();
+        Intrinsics.checkNotNullExpressionValue((Object)builder, (String)"newBuilder()");
+        AdDataRefreshRequestKt.Dsl dsl = companion._create(builder);
+        function1.invoke((Object)dsl);
+        return dsl._build();
+    }
+
+    public static final AdDataRefreshRequestOuterClass.AdDataRefreshRequest copy(AdDataRefreshRequestOuterClass.AdDataRefreshRequest adDataRefreshRequest, Function1<? super AdDataRefreshRequestKt.Dsl, Unit> function1) {
+        Intrinsics.checkNotNullParameter((Object)adDataRefreshRequest, (String)"<this>");
+        Intrinsics.checkNotNullParameter(function1, (String)"block");
+        AdDataRefreshRequestKt.Dsl.Companion companion = AdDataRefreshRequestKt.Dsl.Companion;
+        GeneratedMessageLite.Builder builder = adDataRefreshRequest.toBuilder();
+        Intrinsics.checkNotNullExpressionValue((Object)builder, (String)"this.toBuilder()");
+        AdDataRefreshRequestKt.Dsl dsl = companion._create((AdDataRefreshRequestOuterClass.AdDataRefreshRequest.Builder)builder);
+        function1.invoke((Object)dsl);
+        return dsl._build();
+    }
+
+    public static final CampaignStateOuterClass.CampaignState getCampaignStateOrNull(AdDataRefreshRequestOuterClass.AdDataRefreshRequestOrBuilder adDataRefreshRequestOrBuilder) {
+        Intrinsics.checkNotNullParameter((Object)adDataRefreshRequestOrBuilder, (String)"<this>");
+        if (adDataRefreshRequestOrBuilder.hasCampaignState()) {
+            return adDataRefreshRequestOrBuilder.getCampaignState();
+        }
+        return null;
+    }
+
+    public static final DynamicDeviceInfoOuterClass.DynamicDeviceInfo getDynamicDeviceInfoOrNull(AdDataRefreshRequestOuterClass.AdDataRefreshRequestOrBuilder adDataRefreshRequestOrBuilder) {
+        Intrinsics.checkNotNullParameter((Object)adDataRefreshRequestOrBuilder, (String)"<this>");
+        if (adDataRefreshRequestOrBuilder.hasDynamicDeviceInfo()) {
+            return adDataRefreshRequestOrBuilder.getDynamicDeviceInfo();
+        }
+        return null;
+    }
+
+    public static final SessionCountersOuterClass.SessionCounters getSessionCountersOrNull(AdDataRefreshRequestOuterClass.AdDataRefreshRequestOrBuilder adDataRefreshRequestOrBuilder) {
+        Intrinsics.checkNotNullParameter((Object)adDataRefreshRequestOrBuilder, (String)"<this>");
+        if (adDataRefreshRequestOrBuilder.hasSessionCounters()) {
+            return adDataRefreshRequestOrBuilder.getSessionCounters();
+        }
+        return null;
+    }
+
+    public static final StaticDeviceInfoOuterClass.StaticDeviceInfo getStaticDeviceInfoOrNull(AdDataRefreshRequestOuterClass.AdDataRefreshRequestOrBuilder adDataRefreshRequestOrBuilder) {
+        Intrinsics.checkNotNullParameter((Object)adDataRefreshRequestOrBuilder, (String)"<this>");
+        if (adDataRefreshRequestOrBuilder.hasStaticDeviceInfo()) {
+            return adDataRefreshRequestOrBuilder.getStaticDeviceInfo();
+        }
+        return null;
+    }
+}
+

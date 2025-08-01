@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="ffffff" android:layout_width="-1" android:layout_height="-2">
+	<TextView android:id="false" android:padding="2dp" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="4dp" style="resourceId:0x7f120345" />
+	<LinearLayout android:orientation="1" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_toStartOf="false" android:layout_toEndOf="false">
+		<LinearLayout android:gravity="0x10" android:orientation="0" android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="-2">
+			<ImageView android:id="false" android:padding="4dp" android:layout_width="55dp" android:layout_height="55dp" />
+			<TextView android:id="false" android:padding="4dp" android:layout_width="-2" android:layout_height="-2" android:layout_marginStart="15dp" />
+		</LinearLayout>
+		<TextView android:textColor="000" android:id="false" android:background="ffffff" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:layout_marginStart="4dp" android:layout_marginEnd="4dp" />
+	</LinearLayout>
+	<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="2dp" android:layout_width="-2" android:layout_height="-2" android:layout_alignParentEnd="true" app:srcCompat="res/drawable/ic_reoder.xml" />
+	<View android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="10dp" android:layout_below="false" />
+</RelativeLayout>

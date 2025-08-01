@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="f2f2f2" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:gravity="0x11" android:orientation="1" android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_alignParentTop="true">
+		<View android:id="false" android:background="37474f" android:layout_width="-1" android:layout_height="5dp" android:layout_alignParentTop="true" />
+		<androidx.cardview.widget.CardView android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_centerInParent="true" app:cardCornerRadius="2dp" app:cardElevation="2dp" app:cardUseCompatPadding="true">
+			<LinearLayout android:orientation="1" android:id="false" android:layout_width="-2" android:layout_height="-2" />
+		</androidx.cardview.widget.CardView>
+		<View android:background="37474f" android:layout_width="-1" android:layout_height="5dp" android:layout_below="false" />
+	</RelativeLayout>
+	<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_below="false">
+		<RelativeLayout android:id="false" android:padding="10dp" android:visibility="2" android:layout_width="-2" android:layout_height="-2">
+			<androidx.appcompat.widget.AppCompatImageButton android:gravity="0x10" android:id="false" android:background="{2:16843534}" android:layout_width="30dp" android:layout_height="30dp" android:layout_marginLeft="10dp" android:tint="263238" app:srcCompat="res/drawable/ic_settings.xml" />
+			<androidx.appcompat.widget.AppCompatImageButton android:gravity="0x10" android:id="false" android:background="{2:16843534}" android:layout_width="30dp" android:layout_height="30dp" android:layout_marginLeft="15dp" android:tint="263238" android:layout_toRightOf="false" app:srcCompat="res/drawable/ic_paper_scroll.xml" />
+		</RelativeLayout>
+		<CheckBox android:gravity="0x10" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="15dp" android:text="Text Only" android:layout_toRightOf="false" />
+	</RelativeLayout>
+	<RelativeLayout android:layout_width="-1" android:layout_height="-1" android:layout_above="false" android:layout_below="false">
+		<ImageView android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="15dp" android:layout_centerInParent="true" />
+		<EditText android:gravity="0x3" android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:layout_margin="15dp" android:layout_centerInParent="true" style="resourceId:0x7f120325" />
+	</RelativeLayout>
+	<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="15dp" android:layout_alignParentBottom="true">
+		<RelativeLayout android:gravity="0x10" android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="-2">
+			<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2">
+				<LinearLayout android:orientation="1" android:layout_width="-2" android:layout_height="-2">
+					<TextView android:textStyle="0x1" android:layout_gravity="0x10" android:layout_width="-2" android:layout_height="-2" android:text="Print Type" style="resourceId:0x7f120331" />
+					<RadioGroup android:orientation="0" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp">
+						<RadioButton android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="Text" />
+						<RadioButton android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="Image" />
+					</RadioGroup>
+				</LinearLayout>
+				<CheckBox android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:text="Bold" android:layout_marginStart="10dp" />
+			</LinearLayout>
+		</RelativeLayout>
+		<LinearLayout android:gravity="0x11" android:orientation="0" android:id="false" android:layout_width="-1" android:layout_height="55dp" android:layout_below="false">
+			<LinearLayout android:gravity="0x11" android:layout_gravity="0x11" android:orientation="0" android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="55dp">
+				<TextView android:textStyle="0x1" android:layout_gravity="0x10" android:id="false" android:layout_width="-2" android:layout_height="-2" style="resourceId:0x7f120331" />
+				<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginLeft="20dp" android:foreground="{2:16843534}" android:tint="666666" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_format_align_left.xml" />
+				<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:foreground="{2:16843534}" android:tint="666666" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_format_align_center.xml" />
+				<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:foreground="{2:16843534}" android:tint="666666" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_format_align_right.xml" />
+			</LinearLayout>
+			<RelativeLayout android:id="false" android:padding="10dp" android:visibility="2" android:layout_width="-1" android:layout_height="-2">
+				<TextView android:textColor="000" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="5dp" android:text="Resize" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+				<SeekBar android:id="false" android:layout_width="-1" android:layout_height="-2" android:max="95" android:thumb="res/drawable/seek_thumb_primary_outline.xml" android:layout_toLeftOf="false" android:layout_toRightOf="false" android:layout_centerVertical="true" />
+				<TextView android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="5dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+			</RelativeLayout>
+			<RelativeLayout android:id="false" android:padding="10dp" android:visibility="2" android:layout_width="-1" android:layout_height="-2">
+				<TextView android:textColor="000" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="5dp" android:text="Compress" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+				<SeekBar android:id="false" android:layout_width="-1" android:layout_height="-2" android:max="95" android:thumb="res/drawable/seek_thumb_primary_outline.xml" android:layout_toLeftOf="false" android:layout_toRightOf="false" android:layout_centerVertical="true" />
+				<TextView android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="5dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+			</RelativeLayout>
+		</LinearLayout>
+		<HorizontalScrollView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_toLeftOf="false" android:layout_below="false" android:layout_toStartOf="false">
+			<LinearLayout android:orientation="0" android:layout_width="-2" android:layout_height="-2">
+				<LinearLayout android:orientation="1" android:id="false" android:background="{2:16843534}" android:padding="5dp" android:clickable="true" android:layout_width="-2" android:layout_height="-2">
+					<ProgressBar android:layout_gravity="0x1" android:id="false" android:visibility="2" android:layout_width="30dp" android:layout_height="30dp" android:layout_marginLeft="20dp" android:layout_marginTop="20dp" android:layout_marginRight="20dp" android:indeterminate="true" style="resourceId:0x7f120277" />
+					<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="30dp" android:layout_height="30dp" android:tint="263238" app:srcCompat="res/drawable/ic_edit.xml" />
+					<TextView android:textSize="12sp" android:layout_gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Edit" />
+				</LinearLayout>
+				<LinearLayout android:orientation="1" android:id="false" android:background="{2:16843534}" android:padding="5dp" android:clickable="true" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp">
+					<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="30dp" android:layout_height="30dp" android:tint="263238" app:srcCompat="res/drawable/ic_align.xml" />
+					<TextView android:textSize="12sp" android:layout_gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Align" />
+				</LinearLayout>
+				<LinearLayout android:orientation="1" android:id="false" android:background="{2:16843534}" android:padding="5dp" android:clickable="true" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp">
+					<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="30dp" android:layout_height="30dp" android:tint="263238" app:srcCompat="res/drawable/ic_resize.xml" />
+					<TextView android:textSize="12sp" android:layout_gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Resize" />
+				</LinearLayout>
+				<LinearLayout android:orientation="1" android:id="false" android:background="{2:16843534}" android:padding="5dp" android:clickable="true" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp">
+					<androidx.appcompat.widget.AppCompatImageView android:layout_width="30dp" android:layout_height="30dp" android:layout_marginLeft="10dp" android:tint="263238" app:srcCompat="res/drawable/ic_compress.xml" />
+					<TextView android:textSize="12sp" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Compress" />
+				</LinearLayout>
+				<LinearLayout android:orientation="1" android:id="false" android:background="{2:16843534}" android:padding="5dp" android:clickable="true" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginRight="10dp">
+					<androidx.appcompat.widget.AppCompatImageView android:layout_width="30dp" android:layout_height="30dp" android:layout_marginLeft="10dp" android:tint="263238" app:srcCompat="res/drawable/ic_image_filter.xml" />
+					<TextView android:textSize="12sp" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Effects" />
+				</LinearLayout>
+			</LinearLayout>
+		</HorizontalScrollView>
+		<LinearLayout android:orientation="0" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_below="false" android:layout_alignParentRight="true" android:layout_alignParentEnd="true">
+			<View android:id="false" android:background="cccccc" android:layout_width="1dp" android:layout_height="55dp" />
+			<androidx.cardview.widget.CardView android:layout_gravity="0x10" android:id="false" android:layout_width="-2" android:layout_height="55dp" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:layout_centerVertical="true" app:cardBackgroundColor="resourceId:0x106000b" app:cardCornerRadius="3dp" app:cardElevation="2dp">
+				<com.balysv.materialripple.MaterialRippleLayout android:layout_width="-1" android:layout_height="-2" style="resourceId:0x7f12012d">
+					<androidx.appcompat.widget.AppCompatImageView android:gravity="0x11" android:id="false" android:layout_width="45dp" android:layout_height="45dp" android:layout_margin="5dp" android:tint="7cb342" app:srcCompat="res/drawable/arrow_right_bold_outline.xml" />
+				</com.balysv.materialripple.MaterialRippleLayout>
+			</androidx.cardview.widget.CardView>
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:background="{2:16843534}" android:visibility="2" android:layout_width="40dp" android:layout_height="40dp" android:layout_margin="10dp" android:tint="263238" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_printer.xml" />
+		</LinearLayout>
+	</RelativeLayout>
+</RelativeLayout>

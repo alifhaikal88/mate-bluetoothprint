@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+	<item android:id="resourceId:0x1020000">
+		<shape android:shape="0">
+			<corners android:radius="5dp" android:topLeftRadius="5dp" android:topRightRadius="5dp" android:bottomLeftRadius="5dp" android:bottomRightRadius="5dp" />
+			<gradient android:startColor="7fcccccc" android:endColor="7fcccccc" android:angle="{4:1132920832}" android:centerY="{4:1061158912}" android:centerColor="7fcccccc" />
+		</shape>
+	</item>
+	<item android:id="resourceId:0x102000d">
+		<clip>
+			<shape>
+				<corners android:radius="5dp" android:topLeftRadius="5dp" android:topRightRadius="5dp" android:bottomLeftRadius="5dp" android:bottomRightRadius="5dp" />
+				<gradient android:startColor="3fb8ff" android:endColor="3fb8ff" android:angle="{4:1132920832}" android:centerY="{4:1061158912}" android:centerColor="3fb8ff" />
+			</shape>
+		</clip>
+	</item>
+</layer-list>

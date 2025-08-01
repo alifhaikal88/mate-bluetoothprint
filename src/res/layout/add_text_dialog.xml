@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:background="b3000" android:layout_width="-1" android:layout_height="-1">
+	<TextView android:textSize="15sp" android:textColor="ffffff" android:id="false" android:background="res/drawable/rounded_border_text_view.xml" android:padding="10dp" android:layout_width="-2" android:layout_height="-2" android:layout_margin="20dp" android:text="Done" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:textAllCaps="false" android:layout_alignParentEnd="true" />
+	<EditText android:textSize="40sp" android:gravity="0x11" android:id="false" android:background="resourceId:0x0" android:layout_width="-1" android:layout_height="-1" android:hint="Enter text here" android:layout_above="false" android:layout_below="false" android:inputType="0x20001" style="resourceId:0x7f120333">
+		<requestFocus />
+	</EditText>
+	<LinearLayout android:orientation="1" android:id="false" android:background="ffffff" android:layout_width="-1" android:layout_height="100dp" android:layout_above="false">
+		<GridView android:gravity="0x11" android:id="false" android:layout_width="-1" android:layout_height="-1" android:layout_marginTop="4dp" android:numColumns="-1" android:rowCount="2" android:columnCount="4" />
+	</LinearLayout>
+	<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_alignParentBottom="true">
+		<androidx.recyclerview.widget.RecyclerView android:orientation="0" android:id="false" android:layout_width="-1" android:layout_height="-2" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+	</RelativeLayout>
+</RelativeLayout>

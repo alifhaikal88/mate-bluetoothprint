@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.balysv.materialripple.MaterialRippleLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-2" style="resourceId:0x7f12012f">
+	<LinearLayout android:gravity="0x10" android:orientation="0" android:id="false" android:clickable="true" android:layout_width="-1" android:layout_height="-2">
+		<View android:layout_width="30dp" android:layout_height="0dp" />
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="45dp" android:layout_height="45dp" android:layout_marginTop="10dp" android:layout_marginBottom="10dp" android:scaleType="6" android:tint="666666" app:srcCompat="res/drawable/ic_receipt.xml" />
+		<ImageView android:id="false" android:layout_width="45dp" android:layout_height="45dp" android:layout_marginTop="10dp" android:layout_marginBottom="10dp" />
+		<View android:layout_width="25dp" android:layout_height="0dp" />
+		<RelativeLayout android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+			<LinearLayout android:gravity="0x10" android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_centerVertical="true">
+				<LinearLayout android:orientation="1" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+					<TextView android:textColor="263238" android:id="false" android:layout_width="-2" android:layout_height="-2" style="resourceId:0x7f12015b" />
+					<TextView android:textColor="999999" android:id="false" android:layout_width="-2" android:layout_height="-2" android:maxLines="1" style="resourceId:0x7f12015a" />
+				</LinearLayout>
+				<View android:layout_width="35dp" android:layout_height="0dp" />
+				<ImageButton android:id="false" android:background="{2:2130969361}" android:layout_width="-2" android:layout_height="{2:2130968580}" app:srcCompat="res/drawable/ic_more_vert.xml" app:tint="666666" />
+				<View android:layout_width="35dp" android:layout_height="0dp" />
+			</LinearLayout>
+			<View android:background="cccccc" android:layout_width="-1" android:layout_height="1px" android:layout_marginTop="5dp" android:layout_alignParentBottom="true" />
+		</RelativeLayout>
+	</LinearLayout>
+</com.balysv.materialripple.MaterialRippleLayout>

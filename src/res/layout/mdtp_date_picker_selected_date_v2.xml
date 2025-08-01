@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x30" android:orientation="1" android:id="false" android:background="09688" android:padding="16dp" android:layout_width="-1" android:layout_height="-2dp" android:layout_weight="{4:1065353216}">
+	<com.wdullaer.materialdatetimepicker.AccessibleTextView android:textSize="16sp" android:textColor="res/color/mdtp_date_picker_selector.xml" android:gravity="0x10" android:layout_gravity="0x11" android:id="false" android:background="resourceId:0x106000d" android:layout_width="-1" android:layout_height="-2" android:layout_marginBottom="4dp" android:includeFontPadding="false" />
+	<com.wdullaer.materialdatetimepicker.AccessibleLinearLayout android:textColor="res/color/mdtp_date_picker_selector.xml" android:layout_gravity="0x11" android:orientation="0" android:id="false" android:background="resourceId:0x106000d" android:clickable="true" android:layout_width="-1" android:layout_height="-2">
+		<TextView android:textSize="30sp" android:textColor="res/color/mdtp_date_picker_selector.xml" android:gravity="0x3" android:layout_gravity="0x10" android:id="false" android:background="resourceId:0x106000d" android:duplicateParentState="true" android:layout_width="-2" android:layout_height="-2" android:includeFontPadding="false" />
+	</com.wdullaer.materialdatetimepicker.AccessibleLinearLayout>
+</LinearLayout>

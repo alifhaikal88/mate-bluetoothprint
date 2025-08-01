@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:theme="resourceId:0x7f12002b" android:orientation="1" android:background="res/drawable/dialog_background.xml" android:padding="10dp" android:layout_width="-1" android:layout_height="-2">
+	<CheckBox android:id="false" android:layout_width="-1" android:layout_height="-2" android:text="Justified Columns" />
+	<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_marginStart="15dp">
+		<TextView android:layout_gravity="0x10" android:layout_width="-2" android:layout_height="-2" android:text="Text Block Spacing" />
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="50dp" android:layout_height="50dp" android:src="res/drawable/minus.xml" android:layout_marginStart="15dp" app:tint="cccccc" />
+		<TextView android:layout_gravity="0x10" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginStart="5dp" android:layout_marginEnd="5dp" />
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="50dp" android:layout_height="50dp" android:src="res/drawable/plus.xml" android:layout_marginEnd="20dp" app:tint="cccccc" />
+	</LinearLayout>
+	<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp" android:layout_marginBottom="5dp" android:weightSum="{4:1073741824}">
+		<Button android:id="false" android:padding="8dp" android:layout_width="-1" android:layout_height="-2" android:text="Cancel" android:layout_weight="{4:1065353216}" android:layout_marginEnd="5dp" />
+		<Button android:id="false" android:padding="8dp" android:layout_width="-1" android:layout_height="-2" android:text="Ok" android:layout_weight="{4:1065353216}" android:layout_marginStart="5dp" />
+	</LinearLayout>
+</LinearLayout>

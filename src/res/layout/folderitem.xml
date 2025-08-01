@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="0" android:id="false" android:padding="7dp" android:layout_width="100dp" android:layout_height="100dp" style="resourceId:0x7f12010b">
+	<ImageView android:id="false" android:background="res/drawable/folderitem_bg.xml" android:padding="4194304unknown unit:0x31" android:layout_width="-2" android:layout_height="-2" android:scaleType="6" android:cropToPadding="true" android:layout_above="false" android:layout_centerHorizontal="true" />
+	<TextView android:ellipsize="3" android:id="false" android:layout_width="-2" android:layout_height="-2" android:maxLines="1" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

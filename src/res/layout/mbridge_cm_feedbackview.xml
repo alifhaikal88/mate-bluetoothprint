@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="73000" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:layout_gravity="0x11" android:background="res/drawable/mbridge_cm_feedback_dialog_view_bg.xml" android:layout_width="300dp" android:layout_height="-2" android:layout_margin="30dp">
+		<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="270dp" android:layout_centerInParent="true">
+			<RelativeLayout android:layout_width="-1" android:layout_height="0dp" android:layout_weight="{4:1065353216}">
+				<TextView android:textSize="20sp" android:textStyle="0x1" android:textColor="ff000" android:gravity="0x11" android:id="false" android:layout_width="-1" android:layout_height="-1" android:text="用户反馈" android:singleLine="true" android:textAllCaps="false" />
+				<Button android:textSize="18sp" android:textColor="ff000" android:gravity="0x11" android:id="false" android:background="resourceId:0x0" android:paddingLeft="1dp" android:paddingRight="13dp" android:layout_width="28dp" android:layout_height="-2" android:text="x" android:layout_alignParentRight="true" android:paddingStart="1dp" android:paddingEnd="13dp" android:layout_alignParentEnd="true" />
+			</RelativeLayout>
+			<ScrollView android:id="false" android:layout_width="-1" android:layout_height="0dp" android:layout_weight="{4:1084227584}" android:layout_below="false">
+				<LinearLayout android:orientation="0" android:id="false" android:layout_width="-1" android:layout_height="-2" />
+			</ScrollView>
+			<LinearLayout android:gravity="0x11" android:layout_gravity="0x11" android:orientation="0" android:background="res/drawable/mbridge_cm_feedback_dialog_view_bg.xml" android:layout_width="-1" android:layout_height="0dp" android:layout_weight="{4:1065353216}" android:layout_below="false">
+				<Button android:textSize="18sp" android:textColor="ffffffff" android:gravity="0x11" android:id="false" android:background="res/drawable/mbridge_cm_feedback_choice_btn_bg_pressed.xml" android:layout_width="-1" android:layout_height="28dp" android:layout_marginTop="6dp" android:layout_marginBottom="6dp" android:text="提交" android:textAllCaps="false" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" />
+			</LinearLayout>
+			<Button android:textSize="18sp" android:textColor="8fc31f" android:id="false" android:background="resourceId:0x0" android:layout_width="-1" android:layout_height="0dp" android:text="Mintegral隐私政策" android:layout_weight="{4:1065353216}" android:textAllCaps="false" />
+		</LinearLayout>
+	</RelativeLayout>
+</FrameLayout>

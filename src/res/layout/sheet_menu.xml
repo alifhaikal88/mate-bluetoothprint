@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:id="false" android:layout_width="-1" android:layout_height="-2" app:behavior_hideable="false" app:behavior_peekHeight="0dp">
+	<RelativeLayout android:id="false" android:paddingTop="10dp" android:paddingBottom="5dp" android:layout_width="-1" android:layout_height="-2" android:paddingStart="10dp" android:paddingEnd="10dp">
+		<TextView android:textStyle="0x1" android:layout_width="-2" android:layout_height="-2" android:text="Add Entry" android:layout_marginStart="15dp" />
+		<TextView android:textSize="12sp" android:layout_width="-2" android:layout_height="-2" android:text="Help" android:layout_centerVertical="true" android:layout_marginStart="15dp" android:layout_toStartOf="false" />
+		<androidx.appcompat.widget.AppCompatImageButton android:gravity="0x10" android:id="false" android:background="{2:2130969361}" android:layout_width="-2" android:layout_height="-2" android:layout_marginEnd="15dp" android:layout_alignParentEnd="true" app:srcCompat="res/drawable/ic_expand_arrow_reverse.xml" app:tint="666666" />
+	</RelativeLayout>
+	<TextView android:textSize="12sp" android:id="false" android:background="e6e6e6" android:padding="10dp" android:visibility="2" android:layout_width="-1" android:layout_height="-2" />
+	<LinearLayout android:orientation="1" android:background="resourceId:0x106000b" android:paddingLeft="5dp" android:paddingTop="25dp" android:paddingRight="5dp" android:paddingBottom="25dp" android:layout_width="-1" android:layout_height="-2">
+		<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2">
+			<LinearLayout android:gravity="0x11" android:orientation="1" android:id="false" android:background="{2:2130969361}" android:paddingTop="7dp" android:paddingBottom="7dp" android:clickable="true" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_width="25dp" android:layout_height="25dp" android:tint="1976d2" app:srcCompat="res/drawable/ic_text.xml" />
+				<TextView android:textAppearance="resourceId:0x7f12016b" android:textColor="666666" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" app:fontFamily="sans-serif-medium" />
+			</LinearLayout>
+			<LinearLayout android:gravity="0x11" android:orientation="1" android:id="false" android:background="{2:2130969361}" android:paddingTop="7dp" android:paddingBottom="7dp" android:clickable="true" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_width="25dp" android:layout_height="25dp" android:tint="1976d2" app:srcCompat="res/drawable/ic_image.xml" />
+				<TextView android:textAppearance="resourceId:0x7f12016b" android:textColor="666666" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" app:fontFamily="sans-serif-medium" />
+			</LinearLayout>
+			<LinearLayout android:gravity="0x11" android:orientation="1" android:id="false" android:background="{2:2130969361}" android:paddingTop="7dp" android:paddingBottom="7dp" android:clickable="true" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_width="25dp" android:layout_height="25dp" android:tint="1976d2" app:srcCompat="res/drawable/ic_text_special.xml" />
+				<TextView android:textAppearance="resourceId:0x7f12016b" android:textColor="666666" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" app:fontFamily="sans-serif-medium" />
+			</LinearLayout>
+		</LinearLayout>
+		<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+			<LinearLayout android:gravity="0x11" android:orientation="1" android:id="false" android:background="{2:2130969361}" android:paddingTop="7dp" android:paddingBottom="7dp" android:clickable="true" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_width="25dp" android:layout_height="25dp" android:tint="1976d2" app:srcCompat="res/drawable/ic_lines.xml" />
+				<TextView android:textAppearance="resourceId:0x7f12016b" android:textColor="666666" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" app:fontFamily="sans-serif-medium" />
+			</LinearLayout>
+			<LinearLayout android:gravity="0x11" android:orientation="1" android:id="false" android:background="{2:2130969361}" android:paddingTop="7dp" android:paddingBottom="7dp" android:clickable="true" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_width="25dp" android:layout_height="25dp" android:tint="1976d2" app:srcCompat="res/drawable/ic_barcode.xml" />
+				<TextView android:textAppearance="resourceId:0x7f12016b" android:textColor="666666" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" app:fontFamily="sans-serif-medium" />
+			</LinearLayout>
+			<LinearLayout android:gravity="0x11" android:orientation="1" android:id="false" android:background="{2:2130969361}" android:paddingTop="7dp" android:paddingBottom="7dp" android:clickable="true" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_width="25dp" android:layout_height="25dp" android:tint="1976d2" app:srcCompat="res/drawable/ic_qrcode.xml" />
+				<TextView android:textAppearance="resourceId:0x7f12016b" android:textColor="666666" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" app:fontFamily="sans-serif-medium" />
+			</LinearLayout>
+		</LinearLayout>
+		<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+			<LinearLayout android:gravity="0x11" android:orientation="1" android:id="false" android:background="{2:2130969361}" android:paddingTop="7dp" android:paddingBottom="7dp" android:clickable="true" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_width="25dp" android:layout_height="25dp" android:tint="1976d2" app:srcCompat="res/drawable/ic_align.xml" />
+				<TextView android:textAppearance="resourceId:0x7f12016b" android:textColor="666666" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" app:fontFamily="sans-serif-medium" />
+			</LinearLayout>
+			<LinearLayout android:gravity="0x11" android:orientation="1" android:id="false" android:background="{2:2130969361}" android:paddingTop="7dp" android:paddingBottom="7dp" android:clickable="true" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_width="25dp" android:layout_height="25dp" android:tint="1976d2" app:srcCompat="res/drawable/ic_table.xml" />
+				<TextView android:textAppearance="resourceId:0x7f12016b" android:textColor="666666" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" app:fontFamily="sans-serif-medium" />
+			</LinearLayout>
+			<LinearLayout android:gravity="0x11" android:orientation="1" android:id="false" android:background="{2:2130969361}" android:paddingTop="7dp" android:paddingBottom="7dp" android:clickable="true" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_width="25dp" android:layout_height="25dp" android:tint="1976d2" app:srcCompat="res/drawable/ic_text_multi.xml" />
+				<TextView android:textAppearance="resourceId:0x7f12016b" android:textColor="666666" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" app:fontFamily="sans-serif-medium" />
+			</LinearLayout>
+		</LinearLayout>
+		<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+			<LinearLayout android:gravity="0x11" android:orientation="1" android:id="false" android:background="{2:2130969361}" android:paddingTop="7dp" android:paddingBottom="7dp" android:clickable="true" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_width="25dp" android:layout_height="25dp" android:tint="1976d2" app:srcCompat="res/drawable/ic_pdf.xml" />
+				<TextView android:textAppearance="resourceId:0x7f12016b" android:textColor="666666" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" app:fontFamily="sans-serif-medium" />
+			</LinearLayout>
+			<LinearLayout android:gravity="0x11" android:orientation="1" android:id="false" android:background="{2:2130969361}" android:paddingTop="7dp" android:paddingBottom="7dp" android:clickable="true" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_width="25dp" android:layout_height="25dp" android:tint="1976d2" app:srcCompat="res/drawable/ic_notepad.xml" />
+				<TextView android:textAppearance="resourceId:0x7f12016b" android:textColor="666666" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" app:fontFamily="sans-serif-medium" />
+			</LinearLayout>
+			<LinearLayout android:gravity="0x11" android:orientation="1" android:id="false" android:background="{2:2130969361}" android:paddingTop="7dp" android:paddingBottom="7dp" android:clickable="true" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+				<androidx.appcompat.widget.AppCompatImageView android:layout_width="25dp" android:layout_height="25dp" android:tint="1976d2" app:srcCompat="res/drawable/ic_csv.xml" />
+				<TextView android:textAppearance="resourceId:0x7f12016b" android:textColor="666666" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" app:fontFamily="sans-serif-medium" />
+			</LinearLayout>
+		</LinearLayout>
+	</LinearLayout>
+</LinearLayout>

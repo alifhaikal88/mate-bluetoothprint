@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="resourceId:0x106000b" android:paddingLeft="{2:16843683}" android:paddingRight="{2:16843684}" android:layout_width="-1" android:layout_height="-2" android:minHeight="{2:16843655}" android:paddingStart="{2:16843709}" android:paddingEnd="{2:16843710}">
+	<ImageView android:id="false" android:layout_width="40dp" android:layout_height="40dp" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:contentDescription="Displays more info about the list item." android:layout_alignParentStart="true" />
+	<RelativeLayout android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" android:layout_toLeftOf="false" android:layout_toRightOf="false" android:layout_centerVertical="true" android:layout_toStartOf="false" android:layout_toEndOf="false">
+		<TextView android:textAppearance="{2:16843679}" android:textSize="15sp" android:textColor="resourceId:0x1060003" android:id="resourceId:0x1020014" android:layout_width="-2" android:layout_height="-1" android:layout_alignParentLeft="true" android:layout_alignParentStart="true" />
+		<TextView android:textAppearance="{2:16843679}" android:textColor="resourceId:0x1060007" android:gravity="0x800005" android:id="resourceId:0x1020015" android:layout_width="-2" android:layout_height="-1" android:layout_toRightOf="resourceId:0x1020014" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_toEndOf="resourceId:0x1020014" android:layout_alignParentEnd="true" />
+	</RelativeLayout>
+	<ImageView android:id="false" android:layout_width="24dp" android:layout_height="24dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="Displays more info about the list item." android:layout_alignParentEnd="true" />
+</RelativeLayout>

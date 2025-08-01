@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.wdullaer.materialdatetimepicker.VerticalTextView xmlns:android="http://schemas.android.com/apk/res/android" android:textSize="12dp" android:textColor="ffffff" android:gravity="0x51" android:id="false" android:background="0796b" android:paddingTop="9dp" android:visibility="2" android:layout_width="30dp" android:layout_height="-1" android:maxLines="1" android:includeFontPadding="false" android:textAllCaps="true" />

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.Toolbar xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:theme="resourceId:0x7f120215" android:id="false" android:background="334249" android:layout_width="-1" android:layout_height="{2:2130968580}" app:contentInsetStartWithNavigation="0dp" app:popupTheme="resourceId:0x7f12021a">
+	<RelativeLayout android:layout_gravity="0x5" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_centerVertical="true" android:layout_marginEnd="35dp">
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:layout_width="40dp" android:layout_height="40dp" android:tint="edb8b" android:layout_centerInParent="true" app:srcCompat="res/drawable/ic_crown.xml" />
+		<TextView android:textSize="8sp" android:textStyle="0x1" android:layout_width="-2" android:layout_height="-2" android:text="PRO" android:layout_centerInParent="true" />
+	</RelativeLayout>
+</androidx.appcompat.widget.Toolbar>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="0x10" android:layout_gravity="0x10" android:id="false" android:padding="10dp" android:layout_width="-1" android:layout_height="-1">
+	<androidx.appcompat.widget.AppCompatImageView android:id="false" android:background="{2:16843534}" android:layout_width="20dp" android:layout_height="20dp" android:layout_marginLeft="5dp" android:tint="37474f" android:layout_alignParentLeft="true" app:srcCompat="res/drawable/ic_radiobox_marked.xml" />
+	<TextView android:gravity="0x10" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_toRightOf="false" />
+</RelativeLayout>

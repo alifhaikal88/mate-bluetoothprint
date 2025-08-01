@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-2" app:cardBackgroundColor="resourceId:0x106000b" app:cardCornerRadius="7dp" app:cardElevation="3dp" app:cardUseCompatPadding="true">
+	<RelativeLayout android:background="ffffff" android:layout_width="-1" android:layout_height="-1">
+		<RelativeLayout android:id="false" android:padding="5dp" android:layout_width="-1" android:layout_height="-2" android:layout_alignParentTop="true">
+			<TextView android:gravity="0x10" android:id="false" android:padding="5dp" android:layout_width="-1" android:layout_height="-2" android:layout_alignParentLeft="true" style="resourceId:0x7f12010f" />
+			<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x10" android:id="false" android:background="{2:16843534}" android:visibility="2" android:layout_width="25dp" android:layout_height="25dp" android:layout_margin="5dp" android:tint="37474f" android:layout_alignParentRight="true" app:srcCompat="res/drawable/ic_close.xml" />
+			<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x10" android:id="false" android:background="{2:16843534}" android:visibility="2" android:layout_width="25dp" android:layout_height="25dp" android:layout_margin="5dp" android:tint="37474f" android:layout_alignParentRight="true" app:srcCompat="res/drawable/ic_add.xml" />
+		</RelativeLayout>
+		<TextView android:id="false" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_margin="10dp" android:text="Desc" android:layout_below="false" />
+		<EditText android:gravity="0x1" android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:layout_marginBottom="5dp" android:maxLength="20" android:layout_weight="{4:1065353216}" android:layout_below="false" style="resourceId:0x7f120333" />
+		<View android:id="false" android:background="e6e6e6" android:layout_width="-1" android:layout_height="1dp" android:layout_below="false" />
+		<ListView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginBottom="5dp" android:divider="e6e6e6" android:dividerHeight="1dp" android:layout_below="false" />
+	</RelativeLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+	<item>
+		<shape android:shape="0">
+			<solid android:color="ffffff" />
+		</shape>
+	</item>
+	<item android:gravity="0x800015" android:drawable="res/drawable/ic_drop_down.xml" android:right="5dp" />
+</layer-list>

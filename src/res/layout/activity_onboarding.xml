@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:background="resourceId:0x106000b" android:fitsSystemWindows="false" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:layout_width="-1" android:layout_height="0dp" android:layout_weight="{4:1084227584}">
+		<androidx.viewpager.widget.ViewPager android:id="false" android:background="resourceId:0x106000b" android:layout_width="-1" android:layout_height="-1" />
+		<Button android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="10dp" android:text="Skip" android:layout_alignParentRight="true" style="resourceId:0x7f120313" />
+	</RelativeLayout>
+	<LinearLayout android:gravity="0x31" android:orientation="0" android:id="false" android:background="resourceId:0x106000b" android:layout_width="-1" android:layout_height="0dp" android:layout_weight="{4:1065353216}" />
+	<com.balysv.materialripple.MaterialRippleLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2" style="resourceId:0x7f12012f">
+		<Button android:textSize="22sp" android:textStyle="0x1" android:textColor="66bb6a" android:id="false" android:background="e6e6e6" android:padding="10dp" android:layout_width="-1" android:layout_height="-2" android:text="Next" style="resourceId:0x7f120313" />
+	</com.balysv.materialripple.MaterialRippleLayout>
+</LinearLayout>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-2" android:layout_height="-2">
+	<com.wdullaer.materialdatetimepicker.date.AccessibleDateAnimator xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x11" android:id="false" android:background="resourceId:0x106000d" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_width="270dp" android:layout_height="252dp" />
+</FrameLayout>

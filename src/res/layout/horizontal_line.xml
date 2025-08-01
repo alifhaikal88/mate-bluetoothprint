@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:theme="resourceId:0x7f12002b" android:orientation="1" android:background="res/drawable/dialog_background.xml" android:padding="5dp" android:layout_width="-1" android:layout_height="-2">
+	<RelativeLayout android:layout_width="-1" android:layout_height="-2">
+		<RelativeLayout android:paddingTop="5dp" android:paddingBottom="5dp" android:layout_width="-1" android:layout_height="-2">
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginLeft="10dp" android:foreground="{2:16843534}" android:tint="000" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_close.xml" />
+			<TextView android:textStyle="0x1" android:textColor="000" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_toLeftOf="false" android:layout_toRightOf="false" android:layout_centerInParent="true" style="resourceId:0x7f12010f" />
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginRight="10dp" android:foreground="{2:16843534}" android:tint="097a7" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_done.xml" />
+		</RelativeLayout>
+	</RelativeLayout>
+	<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="5dp">
+		<androidx.appcompat.widget.AppCompatButton android:textStyle="0x1" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="5dp" android:text="Bold" android:textAllCaps="false" style="resourceId:0x7f120315" />
+		<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:weightSum="{4:1073741824}">
+			<RadioButton android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:checked="true" android:layout_weight="{4:1065353216}" style="resourceId:0x7f12011e" />
+			<RadioButton android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:layout_weight="{4:1065353216}" style="resourceId:0x7f12011e" />
+		</LinearLayout>
+		<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:weightSum="{4:1073741824}">
+			<RadioButton android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:layout_weight="{4:1065353216}" style="resourceId:0x7f12011e" />
+			<RadioButton android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:layout_weight="{4:1065353216}" style="resourceId:0x7f12011e" />
+		</LinearLayout>
+		<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_weight="{4:1065353216}">
+			<Button android:id="false" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:text="Custom" />
+			<RadioButton android:id="false" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="5dp" style="resourceId:0x7f12011e" />
+			<EditText android:id="false" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:ems="1" android:maxLength="1" />
+		</LinearLayout>
+		<RadioButton android:id="false" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="5dp" android:layout_weight="{4:1065353216}" style="resourceId:0x7f12011e" />
+	</LinearLayout>
+</LinearLayout>

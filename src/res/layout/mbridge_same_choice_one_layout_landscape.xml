@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.mbridge.msdk.dycreator.baseview.cusview.MBridgeFramLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="false" android:layout_width="-1" android:layout_height="-1">
+	<LinearLayout android:gravity="0x11" android:orientation="0" android:layout_width="-1" android:layout_height="-1" android:layout_marginTop="75dp">
+		<RelativeLayout android:id="false" android:layout_width="0dp" android:layout_height="-2" android:layout_margin="30dp" android:layout_weight="{4:1065353216}">
+			<com.mbridge.msdk.dycreator.baseview.cusview.MBRotationView android:id="false" android:layout_width="-1" android:layout_height="-2">
+				<com.mbridge.msdk.dycreator.baseview.cusview.MBridgeImageView android:id="false" android:layout_width="-1" android:layout_height="150dp" android:scaleType="1" />
+			</com.mbridge.msdk.dycreator.baseview.cusview.MBRotationView>
+			<RelativeLayout android:layout_width="-1" android:layout_height="0dp" android:layout_alignTop="false" android:layout_alignBottom="false">
+				<ImageView android:id="false" android:layout_width="50dp" android:layout_height="50dp" android:src="res/drawable-hdpi-v4/mbridge_icon_play_bg.png" android:layout_centerInParent="true" />
+				<ImageView android:layout_width="-1" android:layout_height="45dp" android:src="res/drawable-hdpi-v4/mbridge_bottom_media_control.png" android:layout_alignParentBottom="true" />
+				<ImageView android:id="false" android:layout_width="60dp" android:layout_height="75dp" android:layout_marginLeft="20dp" android:layout_marginTop="18dp" android:src="res/drawable-hdpi-v4/mbridge_finger_media_control.png" android:layout_alignLeft="false" android:layout_alignTop="false" />
+			</RelativeLayout>
+			<TextView android:textSize="15sp" android:textStyle="0x1" android:textColor="ffffffff" android:ellipsize="3" android:gravity="0x10" android:id="false" android:background="res/drawable/mbridge_reward_shape_choice.xml" android:paddingLeft="45dp" android:layout_width="-1" android:layout_height="45dp" android:lines="1" android:layout_below="false" />
+			<com.mbridge.msdk.videocommon.view.RoundImageView android:id="false" android:layout_width="35dp" android:layout_height="35dp" android:layout_margin="5dp" android:scaleType="6" android:layout_below="false" />
+		</RelativeLayout>
+		<RelativeLayout android:id="false" android:layout_width="0dp" android:layout_height="-2" android:layout_margin="30dp" android:layout_weight="{4:1065353216}">
+			<com.mbridge.msdk.dycreator.baseview.cusview.MBRotationView android:id="false" android:layout_width="-1" android:layout_height="-2">
+				<com.mbridge.msdk.dycreator.baseview.cusview.MBridgeImageView android:id="false" android:layout_width="-1" android:layout_height="150dp" android:scaleType="1" />
+			</com.mbridge.msdk.dycreator.baseview.cusview.MBRotationView>
+			<RelativeLayout android:layout_width="-1" android:layout_height="0dp" android:layout_alignTop="false" android:layout_alignBottom="false">
+				<ImageView android:id="false" android:layout_width="50dp" android:layout_height="50dp" android:src="res/drawable-hdpi-v4/mbridge_icon_play_bg.png" android:layout_centerInParent="true" />
+				<ImageView android:layout_width="-1" android:layout_height="45dp" android:src="res/drawable-hdpi-v4/mbridge_bottom_media_control.png" android:layout_alignParentBottom="true" />
+				<ImageView android:id="false" android:layout_width="60dp" android:layout_height="75dp" android:layout_marginLeft="20dp" android:layout_marginTop="18dp" android:src="res/drawable-hdpi-v4/mbridge_finger_media_control.png" android:layout_alignLeft="false" android:layout_alignTop="false" />
+			</RelativeLayout>
+			<TextView android:textSize="15sp" android:textStyle="0x1" android:textColor="ffffffff" android:ellipsize="3" android:gravity="0x10" android:id="false" android:background="res/drawable/mbridge_reward_shape_choice.xml" android:paddingLeft="45dp" android:layout_width="-1" android:layout_height="45dp" android:lines="1" android:layout_below="false" />
+			<com.mbridge.msdk.videocommon.view.RoundImageView android:id="false" android:layout_width="35dp" android:layout_height="35dp" android:layout_margin="5dp" android:scaleType="6" android:layout_below="false" />
+		</RelativeLayout>
+	</LinearLayout>
+	<TextView android:textSize="11sp" android:gravity="0x11" android:layout_gravity="0x5" android:id="false" android:paddingLeft="10dp" android:paddingRight="10dp" android:visibility="2" android:layout_width="-2" android:layout_height="25dp" android:layout_margin="10dp" />
+	<ImageView android:layout_gravity="0x1" android:id="false" android:layout_width="350dp" android:layout_height="55dp" android:layout_marginTop="20dp" android:src="res/drawable-hdpi-v4/mbridge_reward_two_title_zh.png" />
+	<com.mbridge.msdk.dycreator.baseview.cusview.MBridgeDyImageView android:id="false" android:layout_width="25dp" android:layout_height="25dp" android:src="res/drawable-hdpi-v4/mbridge_reward_notice.png" />
+</com.mbridge.msdk.dycreator.baseview.cusview.MBridgeFramLayout>

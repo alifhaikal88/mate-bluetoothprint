@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="f2f2f2" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:orientation="0" android:id="false" android:background="res/drawable/custom_gradient.xml" android:layout_width="-1" android:layout_height="55dp" android:layout_alignParentTop="true">
+		<androidx.appcompat.widget.AppCompatImageButton android:layout_gravity="0x10" android:id="false" android:background="{2:16843534}" android:layout_width="35dp" android:layout_height="35dp" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_arrow_back.xml" />
+		<TextView android:textSize="20sp" android:textStyle="0x1" android:textColor="ffffff" android:id="false" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:text="Settings" android:layout_toRightOf="false" android:layout_centerVertical="true" />
+	</RelativeLayout>
+	<androidx.core.widget.NestedScrollView android:scrollbars="0x0" android:layout_width="-1" android:layout_height="-1" android:scrollingCache="true" android:layout_below="false">
+		<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+			<TextView android:textAppearance="resourceId:0x7f120165" android:textColor="999999" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="35dp" android:layout_marginTop="10dp" android:layout_marginBottom="10dp" android:text="General Settings" android:layout_marginStart="35dp" />
+			<androidx.cardview.widget.CardView android:visibility="0" android:layout_width="-1" android:layout_height="-2" app:cardCornerRadius="0dp" app:cardElevation="2dp">
+				<LinearLayout android:orientation="1" android:paddingTop="10dp" android:paddingBottom="10dp" android:layout_width="-1" android:layout_height="-2">
+					<TextView android:textAppearance="resourceId:0x7f12017c" android:textColor="37474f" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="15dp" android:text="Thermal Printer Type" android:layout_weight="{4:1065353216}" />
+					<LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_margin="5dp">
+						<RadioGroup android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:weightSum="{4:1073741824}">
+							<RadioButton android:id="false" android:layout_width="-2" android:layout_height="-2" android:checked="true" android:layout_weight="{4:1065353216}" />
+							<RadioButton android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_weight="{4:1065353216}" />
+						</RadioGroup>
+					</LinearLayout>
+					<LinearLayout android:gravity="0x10" android:orientation="0" android:id="false" android:background="{2:2130969329}" android:paddingLeft="15dp" android:paddingRight="5dp" android:clickable="true" android:layout_width="-1" android:layout_height="-2" android:minHeight="50dp">
+						<TextView android:textAppearance="resourceId:0x7f12017c" android:textColor="37474f" android:layout_width="0dp" android:layout_height="-2" android:text="General Settings" android:layout_weight="{4:1065353216}" />
+						<View android:layout_width="35dp" android:layout_height="-2" />
+						<ImageButton android:background="resourceId:0x106000d" android:layout_width="40dp" android:layout_height="40dp" android:tint="999999" app:srcCompat="res/drawable/ic_arrow_right.xml" />
+					</LinearLayout>
+					<LinearLayout android:gravity="0x10" android:orientation="0" android:id="false" android:background="{2:2130969329}" android:paddingLeft="15dp" android:paddingRight="5dp" android:clickable="true" android:layout_width="-1" android:layout_height="-2" android:minHeight="50dp">
+						<TextView android:textAppearance="resourceId:0x7f12017c" android:textColor="263238" android:layout_width="0dp" android:layout_height="-2" android:text="Number of Prints" android:layout_weight="{4:1065353216}" />
+						<View android:layout_width="35dp" android:layout_height="-2" />
+						<ImageButton android:background="resourceId:0x106000d" android:layout_width="40dp" android:layout_height="40dp" android:tint="999999" app:srcCompat="res/drawable/ic_arrow_right.xml" />
+					</LinearLayout>
+					<LinearLayout android:gravity="0x10" android:orientation="0" android:id="false" android:background="{2:2130969329}" android:paddingLeft="15dp" android:paddingRight="5dp" android:clickable="true" android:layout_width="-1" android:layout_height="-2" android:minHeight="50dp">
+						<TextView android:textAppearance="resourceId:0x7f12017c" android:textColor="37474f" android:id="false" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}" />
+						<View android:layout_width="35dp" android:layout_height="-2" />
+						<ImageButton android:background="resourceId:0x106000d" android:layout_width="40dp" android:layout_height="40dp" android:tint="999999" app:srcCompat="res/drawable/ic_arrow_right.xml" />
+					</LinearLayout>
+					<LinearLayout android:gravity="0x10" android:orientation="0" android:id="false" android:background="{2:2130969329}" android:paddingLeft="15dp" android:paddingRight="5dp" android:clickable="true" android:layout_width="-1" android:layout_height="-2" android:minHeight="50dp">
+						<TextView android:textAppearance="resourceId:0x7f12017c" android:textColor="37474f" android:layout_width="0dp" android:layout_height="-2" android:text="Short Codes" android:layout_weight="{4:1065353216}" />
+						<View android:layout_width="35dp" android:layout_height="-2" />
+						<ImageButton android:background="resourceId:0x106000d" android:layout_width="40dp" android:layout_height="40dp" android:tint="999999" app:srcCompat="res/drawable/ic_arrow_right.xml" />
+					</LinearLayout>
+					<LinearLayout android:gravity="0x10" android:orientation="0" android:id="false" android:background="{2:2130969329}" android:paddingLeft="15dp" android:paddingRight="5dp" android:clickable="true" android:layout_width="-1" android:layout_height="-2" android:minHeight="50dp">
+						<TextView android:textAppearance="resourceId:0x7f12017c" android:textColor="37474f" android:layout_width="0dp" android:layout_height="-2" android:text="Fonts" android:layout_weight="{4:1065353216}" />
+						<View android:layout_width="35dp" android:layout_height="-2" />
+						<ImageButton android:background="resourceId:0x106000d" android:layout_width="40dp" android:layout_height="40dp" android:tint="999999" app:srcCompat="res/drawable/ic_arrow_right.xml" />
+					</LinearLayout>
+					<LinearLayout android:gravity="0x10" android:orientation="0" android:id="false" android:background="{2:2130969329}" android:paddingLeft="15dp" android:paddingRight="5dp" android:clickable="true" android:layout_width="-1" android:layout_height="-2" android:minHeight="50dp">
+						<TextView android:textAppearance="resourceId:0x7f12017c" android:textColor="37474f" android:layout_width="0dp" android:layout_height="-2" android:text="Send Notifications" android:layout_weight="{4:1065353216}" />
+						<View android:layout_width="35dp" android:layout_height="-2" />
+						<TextView android:textAppearance="resourceId:0x7f12017c" android:textColor="37474f" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="15dp" android:text="No" />
+					</LinearLayout>
+				</LinearLayout>
+			</androidx.cardview.widget.CardView>
+			<TextView android:textAppearance="resourceId:0x7f120165" android:textColor="999999" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="35dp" android:layout_marginTop="10dp" android:layout_marginBottom="10dp" android:text="Developer Help" android:layout_marginStart="35dp" />
+			<androidx.cardview.widget.CardView android:visibility="0" android:layout_width="-1" android:layout_height="-2" app:cardCornerRadius="0dp" app:cardElevation="2dp">
+				<LinearLayout android:orientation="1" android:paddingTop="10dp" android:paddingBottom="10dp" android:layout_width="-1" android:layout_height="-2">
+					<LinearLayout android:gravity="0x10" android:orientation="0" android:id="false" android:background="{2:2130969329}" android:paddingLeft="15dp" android:paddingRight="5dp" android:clickable="true" android:layout_width="-1" android:layout_height="-2" android:minHeight="50dp">
+						<TextView android:textAppearance="resourceId:0x7f12017c" android:textColor="37474f" android:id="false" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}" />
+						<View android:layout_width="35dp" android:layout_height="-2" />
+						<ImageButton android:background="resourceId:0x106000d" android:layout_width="40dp" android:layout_height="40dp" android:tint="999999" app:srcCompat="res/drawable/ic_arrow_right.xml" />
+					</LinearLayout>
+					<LinearLayout android:gravity="0x10" android:orientation="0" android:id="false" android:background="{2:2130969329}" android:paddingLeft="15dp" android:paddingRight="5dp" android:clickable="true" android:layout_width="-1" android:layout_height="-2" android:minHeight="50dp">
+						<TextView android:textAppearance="resourceId:0x7f12017c" android:textColor="263238" android:id="false" android:layout_width="0dp" android:layout_height="-2" android:layout_weight="{4:1065353216}" />
+						<View android:layout_width="35dp" android:layout_height="-2" />
+						<ImageButton android:background="resourceId:0x106000d" android:layout_width="40dp" android:layout_height="40dp" android:tint="999999" app:srcCompat="res/drawable/ic_arrow_right.xml" />
+					</LinearLayout>
+				</LinearLayout>
+			</androidx.cardview.widget.CardView>
+		</LinearLayout>
+	</androidx.core.widget.NestedScrollView>
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:padding="10dp" android:layout_width="-1" android:layout_height="-2">
+	<RelativeLayout android:layout_width="-1" android:layout_height="-2">
+		<TextView android:textAppearance="resourceId:0x7f12017c" android:textColor="263238" android:id="false" android:layout_width="-2" android:layout_height="-2" />
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:clickable="true" android:layout_width="25dp" android:layout_height="25dp" android:foreground="{2:16843534}" android:tint="000" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="res/drawable/ic_delete.xml" />
+	</RelativeLayout>
+	<AutoCompleteTextView android:gravity="0x3" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="5dp" style="resourceId:0x7f120325" />
+</LinearLayout>

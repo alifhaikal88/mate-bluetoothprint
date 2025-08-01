@@ -1,0 +1,241 @@
+Summary for /storage/emulated/0/show-java/sources/mate.bluetoothprint/jar-files/9.jar
+Decompiled with CFR 0.0
+
+
+com.mbridge.msdk.videocommon.download.a
+----------------------------
+
+<init>(android.content.Context com.mbridge.msdk.foundation.entity.CampaignEx java.lang.String int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl515 : ILOAD : trying to set 1 previously set to 0
+a(int java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl106.1 : INVOKESTATIC : trying to set 1 previously set to 0
+d(com.mbridge.msdk.foundation.entity.CampaignEx )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Underrun type stack
+t()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl39 : ALOAD_0 : trying to set 1 previously set to 0
+r()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl32 : ALOAD_0 : trying to set 1 previously set to 0
+
+
+com.mbridge.msdk.videocommon.download.c
+----------------------------
+
+a(int java.lang.String boolean int boolean int java.util.List<com.mbridge.msdk.foundation.entity.CampaignEx> boolean )
+  Unable to fully structure code
+
+
+com.mbridge.msdk.videocommon.download.e
+----------------------------
+
+a()
+  Unable to fully structure code
+
+
+com.mbridge.msdk.videocommon.download.g
+----------------------------
+
+a(java.util.Map<java.lang.String, java.lang.String> java.lang.String com.mbridge.msdk.videocommon.download.g$d )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl158 : RETURN : trying to set 1 previously set to 0
+a(java.lang.String com.mbridge.msdk.videocommon.download.g$a )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl137 : RETURN : trying to set 1 previously set to 0
+
+
+com.mbridge.msdk.videocommon.download.k
+----------------------------
+
+a(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl119 : FAKE_TRY : trying to set 1 previously set to 0
+
+
+com.mbridge.msdk.videocommon.download.m
+----------------------------
+
+c(com.mbridge.msdk.foundation.entity.CampaignEx )
+  Loose catch block
+a(java.util.List<com.mbridge.msdk.foundation.entity.CampaignEx> boolean )
+  Unable to fully structure code
+
+
+com.mbridge.msdk.videocommon.download.n
+----------------------------
+
+<init>(android.content.Context com.mbridge.msdk.foundation.entity.CampaignEx java.util.concurrent.ExecutorService java.lang.String int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl70 : ALOAD_0 : trying to set 1 previously set to 0
+<init>(android.content.Context java.util.List<com.mbridge.msdk.foundation.entity.CampaignEx> java.util.concurrent.ExecutorService java.lang.String int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl70 : ALOAD_0 : trying to set 1 previously set to 0
+b(java.util.List<com.mbridge.msdk.foundation.entity.CampaignEx> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Underrun type stack
+d(com.mbridge.msdk.foundation.entity.CampaignEx )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Underrun type stack
+e()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl65 : RETURN : trying to set 0 previously set to 1
+a(int boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[TRYBLOCK]], but top level block is 20[FORLOOP]
+a(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl51 : ALOAD : trying to set 1 previously set to 0
+a(java.lang.String int boolean java.util.List<com.mbridge.msdk.foundation.entity.CampaignEx> boolean )
+  Unable to fully structure code
+a()
+  Unable to fully structure code
+b()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl72.1 : RETURN : trying to set 0 previously set to 1
+
+
+com.unity3d.ads.adplayer.AndroidFullscreenWebViewAdPlayer
+----------------------------
+
+destroy(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.unity3d.ads.core.data.repository.AndroidSessionRepository
+----------------------------
+
+getGatewayCache(kotlin.coroutines.Continuation<? super com.google.protobuf.ByteString> )
+  Unable to fully structure code
+getPrivacy(kotlin.coroutines.Continuation<? super com.google.protobuf.ByteString> )
+  Unable to fully structure code
+getPrivacyFsm(kotlin.coroutines.Continuation<? super com.google.protobuf.ByteString> )
+  Unable to fully structure code
+setPrivacy(com.google.protobuf.ByteString kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+setPrivacyFsm(com.google.protobuf.ByteString kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.unity3d.ads.core.domain.AndroidSendDiagnosticEvent
+----------------------------
+
+invoke(java.lang.String java.lang.Long java.util.Map<java.lang.String, java.lang.String> java.util.Map<java.lang.String, java.lang.Integer> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.unity3d.ads.core.domain.GetAndroidInitializationRequest
+----------------------------
+
+invoke(kotlin.coroutines.Continuation<? super gateway.v1.UniversalRequestOuterClass$UniversalRequest> )
+  Unable to fully structure code
+
+
+com.unity3d.ads.core.domain.HandleAndroidGatewayUniversalResponse
+----------------------------
+
+invoke(gateway.v1.UniversalResponseOuterClass$UniversalResponse kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.unity3d.ads.core.domain.LegacyLoadUseCase
+----------------------------
+
+loadFailure(long com.unity3d.ads.UnityAds$UnityAdsLoadError java.lang.String java.lang.String com.unity3d.ads.IUnityAdsLoadListener kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+loadStart(kotlin.coroutines.Continuation<? super java.lang.Long> )
+  Unable to fully structure code
+loadSuccess(long java.lang.String com.unity3d.ads.IUnityAdsLoadListener kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invoke(android.content.Context java.lang.String com.unity3d.ads.UnityAdsLoadOptions com.unity3d.ads.IUnityAdsLoadListener kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [15[CASE]], but top level block is 1[TRYBLOCK]
+
+
+com.unity3d.ads.core.domain.LegacyShowUseCase
+----------------------------
+
+showClicked(long java.lang.String com.unity3d.ads.IUnityAdsShowListener kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+showCompleted(long java.lang.String com.unity3d.ads.core.data.model.ShowStatus com.unity3d.ads.IUnityAdsShowListener kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+showError(long com.unity3d.ads.UnityAds$UnityAdsShowError java.lang.String java.lang.String com.unity3d.ads.IUnityAdsShowListener kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+showStarted(long java.lang.String com.unity3d.ads.IUnityAdsShowListener kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+showTimeout(com.unity3d.ads.core.data.model.AdObject boolean long java.lang.String com.unity3d.ads.IUnityAdsShowListener kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invoke(android.content.Context java.lang.String com.unity3d.ads.UnityAdsShowOptions com.unity3d.ads.IUnityAdsShowListener kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.unity3d.ads.core.domain.SendPrivacyUpdateRequest
+----------------------------
+
+invoke(gateway.v1.PrivacyUpdateRequestOuterClass$PrivacyUpdateRequest kotlin.coroutines.Continuation<? super gateway.v1.PrivacyUpdateResponseOuterClass$PrivacyUpdateResponse> )
+  Unable to fully structure code
+
+
+com.unity3d.ads.core.extensions.UnityAdsShowErrorMapperExtensionKt
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+com.unity3d.services.core.cache.CacheThreadHandler
+----------------------------
+
+downloadFile(java.lang.String java.lang.String int int int java.util.HashMap<java.lang.String, java.util.List<java.lang.String>> boolean com.unity3d.services.core.cache.CacheEventSender )
+  Unable to fully structure code
+
+
+com.unity3d.services.core.configuration.Configuration
+----------------------------
+
+getModuleConfiguration(java.lang.Class )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl40.1 : ACONST_NULL : trying to set 1 previously set to 0
+handleConfigurationData(org.json.JSONObject boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl34 : ALOAD_1 : trying to set 1 previously set to 0
+
+
+com.unity3d.services.core.connectivity.ConnectivityMonitor
+----------------------------
+
+connectionStatusChanged()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl40 : GETSTATIC : trying to set 1 previously set to 0
+
+
+com.unity3d.services.core.domain.task.MetricTask
+----------------------------
+
+invoke-gIAlu-s$suspendImpl(com.unity3d.services.core.domain.task.MetricTask<? super P, R> P kotlin.coroutines.Continuation<? super kotlin.Result<? extends R>> )
+  Unable to fully structure code
+
+
+com.unity3d.services.core.domain.task.InitializeStateCreate
+----------------------------
+
+doWork-gIAlu-s(com.unity3d.services.core.domain.task.InitializeStateCreate$Params kotlin.coroutines.Continuation<? super kotlin.Result<? extends com.unity3d.services.core.configuration.Configuration>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Loose catch block
+
+
+com.unity3d.services.core.domain.task.InitializeStateError
+----------------------------
+
+doWork-gIAlu-s(com.unity3d.services.core.domain.task.InitializeStateError$Params kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.unity3d.services.core.domain.task.InitializeStateNetworkError
+----------------------------
+
+doWork-gIAlu-s(com.unity3d.services.core.domain.task.InitializeStateNetworkError$Params kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Loose catch block
+
+
+com.unity3d.services.core.domain.task.InitializeStateReset
+----------------------------
+
+doWork-gIAlu-s$suspendImpl(com.unity3d.services.core.domain.task.InitializeStateReset com.unity3d.services.core.domain.task.InitializeStateReset$Params kotlin.coroutines.Continuation<? super kotlin.Result<? extends com.unity3d.services.core.configuration.Configuration>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.unity3d.services.core.misc.JsonStorage
+----------------------------
+
+findObject(java.lang.String )
+  Loose catch block

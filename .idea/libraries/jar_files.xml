@@ -1,0 +1,42 @@
+<component name="libraryTable">
+  <library name="jar-files">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/jar-files/14.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/19.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/27.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/22.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/9.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/31.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/18.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/6.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/32.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/11.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/10.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/15.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/24.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/28.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/23.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/20.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/25.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/12.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/16.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/29.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/7.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/33.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/21.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/13.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/26.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/17.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/8.jar!/" />
+      <root url="jar://$PROJECT_DIR$/jar-files/30.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

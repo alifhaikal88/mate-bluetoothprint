@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:theme="resourceId:0x7f12002b" android:background="res/drawable/dialog_background.xml" android:layout_width="-1" android:layout_height="-1" android:layout_margin="15dp">
+	<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+		<RelativeLayout android:paddingTop="5dp" android:paddingBottom="5dp" android:layout_width="-1" android:layout_height="-2">
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginLeft="10dp" android:foreground="{2:16843534}" android:tint="000" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_close.xml" />
+			<TextView android:textStyle="0x1" android:textColor="000" android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="Settings" android:layout_toLeftOf="false" android:layout_toRightOf="false" android:layout_centerInParent="true" style="resourceId:0x7f12010f" />
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginRight="10dp" android:foreground="{2:16843534}" android:tint="097a7" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_done.xml" />
+		</RelativeLayout>
+		<LinearLayout android:orientation="1" android:background="f2f2f2" android:padding="15dp" android:layout_width="-1" android:layout_height="-2">
+			<LinearLayout android:orientation="0" android:layout_width="-2" android:layout_height="-2">
+				<androidx.appcompat.widget.AppCompatButton android:textStyle="0x1" android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="Bold" android:textAllCaps="false" style="resourceId:0x7f120315" />
+				<androidx.appcompat.widget.AppCompatButton android:textStyle="0x1" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="15dp" android:text="Underline" android:textAllCaps="false" style="resourceId:0x7f120315" />
+			</LinearLayout>
+			<TextView android:textStyle="0x1" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="10dp" style="resourceId:0x7f120345" />
+			<LinearLayout android:gravity="0x1" android:layout_gravity="0x1" android:orientation="0" android:layout_width="-1" android:layout_height="-2">
+				<androidx.appcompat.widget.AppCompatButton android:textStyle="0x1" android:textColor="resourceId:0x106000c" android:id="false" android:layout_width="40dp" android:layout_height="40dp" android:layout_margin="5dp" android:text="N" style="resourceId:0x7f120312" />
+				<androidx.appcompat.widget.AppCompatButton android:textStyle="0x1" android:textColor="resourceId:0x106000c" android:id="false" android:layout_width="40dp" android:layout_height="40dp" android:layout_margin="5dp" android:text="DH" style="resourceId:0x7f120312" />
+			</LinearLayout>
+		</LinearLayout>
+	</LinearLayout>
+</ScrollView>

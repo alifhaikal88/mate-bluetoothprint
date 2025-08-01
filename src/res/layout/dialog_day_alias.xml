@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:theme="resourceId:0x7f12002b" android:background="res/drawable/dialog_background.xml" android:padding="5dp" android:scrollbars="0x200" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:layout_marginTop="20dp" android:layout_marginRight="5dp" android:layout_marginBottom="20dp">
+	<LinearLayout android:orientation="1" android:padding="10dp" android:layout_width="-1" android:layout_height="-2">
+		<RelativeLayout android:layout_width="-1" android:layout_height="-2">
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:foreground="{2:16843534}" android:tint="000" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_close.xml" />
+			<TextView android:textStyle="0x1" android:textColor="000" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:layout_toLeftOf="false" android:layout_toRightOf="false" android:layout_centerInParent="true" android:layout_toStartOf="false" android:layout_toEndOf="false" style="resourceId:0x7f12010f" />
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:foreground="{2:16843534}" android:tint="097a7" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="res/drawable/ic_done.xml" />
+		</RelativeLayout>
+		<TableLayout android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp" android:layout_marginBottom="5dp">
+			<TableRow android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="5dp">
+				<TextView android:textSize="12sp" android:textColor="9c27b0" android:layout_width="-2" android:layout_height="-2" android:text="Sunday" />
+				<EditText android:gravity="0x3" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:ems="15" android:maxLength="30" android:layout_marginStart="10dp" style="resourceId:0x7f120333" />
+			</TableRow>
+			<TableRow android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+				<TextView android:textSize="12sp" android:textColor="9c27b0" android:layout_width="-2" android:layout_height="-2" android:text="Monday" />
+				<EditText android:gravity="0x3" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:ems="15" android:maxLength="30" android:layout_marginStart="10dp" style="resourceId:0x7f120333" />
+			</TableRow>
+			<TableRow android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+				<TextView android:textSize="12sp" android:textColor="9c27b0" android:layout_width="-2" android:layout_height="-2" android:text="Tuesday" />
+				<EditText android:gravity="0x3" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:ems="15" android:maxLength="30" android:layout_marginStart="10dp" style="resourceId:0x7f120333" />
+			</TableRow>
+			<TableRow android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+				<TextView android:textSize="12sp" android:textColor="9c27b0" android:layout_width="-2" android:layout_height="-2" android:text="Wednesday" />
+				<EditText android:gravity="0x3" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:ems="15" android:maxLength="30" android:layout_marginStart="10dp" style="resourceId:0x7f120333" />
+			</TableRow>
+			<TableRow android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+				<TextView android:textSize="12sp" android:textColor="9c27b0" android:layout_width="-2" android:layout_height="-2" android:text="Thursday" />
+				<EditText android:gravity="0x3" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:ems="15" android:maxLength="30" android:layout_marginStart="10dp" style="resourceId:0x7f120333" />
+			</TableRow>
+			<TableRow android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+				<TextView android:textSize="12sp" android:textColor="9c27b0" android:layout_width="-2" android:layout_height="-2" android:text="Friday" />
+				<EditText android:gravity="0x3" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:ems="15" android:maxLength="30" android:layout_marginStart="10dp" style="resourceId:0x7f120333" />
+			</TableRow>
+			<TableRow android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+				<TextView android:textSize="12sp" android:textColor="9c27b0" android:layout_width="-2" android:layout_height="-2" android:text="Saturday" />
+				<EditText android:gravity="0x3" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:ems="15" android:maxLength="30" android:layout_marginStart="10dp" style="resourceId:0x7f120333" />
+			</TableRow>
+		</TableLayout>
+	</LinearLayout>
+</ScrollView>

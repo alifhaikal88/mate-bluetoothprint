@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:theme="resourceId:0x7f12002b" android:background="f2f2f2" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:orientation="0" android:id="false" android:background="334249" android:layout_width="-1" android:layout_height="55dp">
+		<androidx.appcompat.widget.AppCompatImageButton android:id="false" android:background="{2:16843534}" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="8dp" android:tint="ffffff" android:layout_alignParentLeft="true" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_arrow_back.xml" />
+		<TextView android:textSize="16sp" android:textStyle="0x1" android:textColor="ffffff" android:id="false" android:padding="8dp" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:text="Select Font" android:layout_toRightOf="false" android:layout_centerVertical="true" />
+	</RelativeLayout>
+	<HorizontalScrollView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="8dp" android:layout_below="false">
+		<com.google.android.material.button.MaterialButtonToggleGroup android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" app:singleSelection="true">
+			<com.google.android.material.button.MaterialButton android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="FAVORITES" app:strokeWidth="2dp" style="{2:2130969183}" />
+			<com.google.android.material.button.MaterialButton android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="CUSTOM" app:strokeWidth="2dp" style="{2:2130969183}" />
+			<com.google.android.material.button.MaterialButton android:id="false" android:layout_width="-2" android:layout_height="-2" android:text="ENGLISH" app:strokeWidth="2dp" style="{2:2130969183}" />
+			<com.google.android.material.button.MaterialButton android:id="false" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:text="CUSTOM 1" app:strokeWidth="2dp" style="{2:2130969183}" />
+			<com.google.android.material.button.MaterialButton android:id="false" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:text="CUSTOM 2" app:strokeWidth="2dp" style="{2:2130969183}" />
+			<com.google.android.material.button.MaterialButton android:id="false" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:text="CUSTOM 3" app:strokeWidth="2dp" style="{2:2130969183}" />
+		</com.google.android.material.button.MaterialButtonToggleGroup>
+	</HorizontalScrollView>
+	<ProgressBar android:layout_gravity="0x11" android:id="false" android:visibility="2" android:layout_width="100dp" android:layout_height="-2" android:layout_marginLeft="20dp" android:layout_marginTop="20dp" android:layout_marginRight="20dp" android:indeterminate="true" android:layout_below="false" android:layout_centerInParent="true" style="resourceId:0x7f12027c" />
+	<LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="8dp" android:layout_below="false">
+		<Button android:gravity="0x11" android:layout_gravity="0x11" android:id="false" android:layout_width="150dp" android:layout_height="-2" android:layout_margin="5dp" android:text="Add Custom Font" />
+		<androidx.recyclerview.widget.RecyclerView android:id="false" android:paddingBottom="75dp" android:scrollbars="0x200" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-1" android:scrollingCache="true" android:divider="e6e6e6" android:dividerHeight="1dp" />
+	</LinearLayout>
+	<RelativeLayout android:background="cfd8dc" android:layout_width="-1" android:layout_height="-2" android:layout_alignParentBottom="true">
+		<RelativeLayout android:id="false" android:background="{2:2130969360}" android:visibility="2" android:clickable="true" android:layout_width="-1" android:layout_height="-2">
+			<TextView android:textSize="22sp" android:textStyle="0x1" android:textColor="f44336" android:layout_width="-2" android:layout_height="-2" android:layout_margin="10dp" android:text="Get More Fonts" android:layout_centerInParent="true" />
+		</RelativeLayout>
+	</RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+	<FrameLayout android:addStatesFromChildren="true" android:layout_width="-2" android:layout_height="-2" android:layout_margin="0dp" style="resourceId:0x7f12001f">
+		<Button android:id="false" android:background="res/drawable-anydpi-v21/applovin_exo_ic_rewind.xml" android:layout_marginLeft="0dp" android:layout_marginRight="0dp" style="resourceId:0x7f120024" />
+	</FrameLayout>
+</merge>

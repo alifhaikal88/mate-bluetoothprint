@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x11" android:orientation="1" android:id="false" android:layout_width="-1" android:layout_height="-1" android:layout_marginTop="133dp" android:layout_above="false">
+	<ImageView android:id="false" android:layout_width="100dp" android:layout_height="100dp" android:layout_marginTop="10dp" />
+	<TextView android:textSize="30sp" android:textColor="000" android:gravity="0x1" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="50dp" android:layout_marginTop="10dp" android:layout_marginRight="50dp" android:lines="1" android:singleLine="true" />
+	<TextView android:textSize="20sp" android:ellipsize="3" android:id="false" android:paddingLeft="147456unknown unit:0x21" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="35dp" android:layout_marginTop="10dp" android:layout_marginRight="36dp" android:singleLine="true" android:lineSpacingExtra="4dp" />
+	<com.mbridge.msdk.nativex.view.mbfullview.StarLevelLayoutView android:gravity="0x1" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp" />
+</LinearLayout>

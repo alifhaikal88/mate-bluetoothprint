@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="false" android:layout_width="100dp" android:layout_height="100dp" android:layout_marginRight="10dp" app:cardBackgroundColor="ffffff" app:cardCornerRadius="7dp" app:cardElevation="3dp" app:cardUseCompatPadding="true" style="resourceId:0x7f12010b">
+	<RelativeLayout android:id="false" android:background="ffffff" android:layout_width="-1" android:layout_height="-1">
+		<ImageView android:id="false" android:padding="4194304unknown unit:0x31" android:layout_width="-1" android:layout_height="-1" android:scaleType="6" android:cropToPadding="true" android:layout_centerInParent="true" />
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:background="{2:16843534}" android:visibility="2" android:layout_width="30dp" android:layout_height="30dp" android:tint="7cb342" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" app:srcCompat="res/drawable/ic_marked_circle.xml" />
+	</RelativeLayout>
+</androidx.cardview.widget.CardView>

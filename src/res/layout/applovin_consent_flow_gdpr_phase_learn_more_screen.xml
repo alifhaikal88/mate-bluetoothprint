@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="false" android:background="res/drawable/applovin_consent_flow_gdpr_rounded_background.xml" android:layout_width="-1" android:layout_height="-1">
+	<ScrollView android:id="false" android:layout_width="-1" android:layout_height="-1" android:layout_marginBottom="150dp">
+		<LinearLayout android:gravity="0x1" android:orientation="1" android:id="false" android:layout_width="-1" android:layout_height="-2">
+			<TextView android:id="false" style="resourceId:0x7f12031d" />
+			<TextView android:id="false" android:layout_marginBottom="20dp" android:text="Thank you for downloading our App! Allowing us and our partners to use this data helps us create a unique App experience, including by:" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" style="resourceId:0x7f12031a" />
+			<LinearLayout android:gravity="0x10" android:orientation="0" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="-1" android:layout_height="-2" android:paddingStart="18dp" android:paddingEnd="18dp">
+				<ImageView android:layout_width="40dp" android:layout_height="40dp" android:layout_marginLeft="4dp" android:layout_marginRight="10dp" android:src="res/drawable-anydpi-v21/applovin_ic_baseline_add_circle_outline.xml" android:layout_marginStart="4dp" android:layout_marginEnd="10dp" />
+				<TextView android:layout_gravity="0x10" android:layout_marginRight="16dp" android:text="Helping keep our App free!" android:layout_marginEnd="16dp" style="resourceId:0x7f12031a" />
+			</LinearLayout>
+			<LinearLayout android:gravity="0x10" android:orientation="0" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="-1" android:layout_height="-2" android:paddingStart="18dp" android:paddingEnd="18dp">
+				<ImageView android:layout_width="40dp" android:layout_height="40dp" android:layout_marginLeft="4dp" android:layout_marginRight="10dp" android:src="res/drawable-anydpi-v21/applovin_ic_baseline_add_circle_outline.xml" android:layout_marginStart="4dp" android:layout_marginEnd="10dp" />
+				<TextView android:layout_gravity="0x10" android:layout_marginRight="16dp" android:text="Giving you a more personal experience, including personalized ads and content" android:layout_marginEnd="16dp" style="resourceId:0x7f12031a" />
+			</LinearLayout>
+			<LinearLayout android:gravity="0x10" android:orientation="0" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="-1" android:layout_height="-2" android:paddingStart="18dp" android:paddingEnd="18dp">
+				<ImageView android:layout_width="40dp" android:layout_height="40dp" android:layout_marginLeft="4dp" android:layout_marginRight="10dp" android:src="res/drawable-anydpi-v21/applovin_ic_baseline_add_circle_outline.xml" android:layout_marginStart="4dp" android:layout_marginEnd="10dp" />
+				<TextView android:layout_gravity="0x10" android:layout_marginRight="16dp" android:text="Helping support product improvements and developments" android:layout_marginEnd="16dp" style="resourceId:0x7f12031a" />
+			</LinearLayout>
+			<LinearLayout android:gravity="0x10" android:orientation="0" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="-1" android:layout_height="-2" android:paddingStart="18dp" android:paddingEnd="18dp">
+				<ImageView android:layout_width="40dp" android:layout_height="40dp" android:layout_marginLeft="4dp" android:layout_marginRight="10dp" android:src="res/drawable-anydpi-v21/applovin_ic_baseline_add_circle_outline.xml" android:layout_marginStart="4dp" android:layout_marginEnd="10dp" />
+				<TextView android:layout_gravity="0x10" android:layout_marginRight="16dp" android:text="Allowing you to participate in promotions" android:layout_marginEnd="16dp" style="resourceId:0x7f12031a" />
+			</LinearLayout>
+			<TextView android:layout_marginTop="10dp" android:layout_marginBottom="20dp" android:text="You can always change your selections later. If you choose not to share your data, you will still be able to access the App and you will still receive ads. However, those ads may be less relevant to your interests." android:layout_marginStart="16dp" android:layout_marginEnd="16dp" style="resourceId:0x7f12031a" />
+		</LinearLayout>
+	</ScrollView>
+	<FrameLayout android:layout_gravity="0x50" android:id="false" android:layout_width="-1" android:layout_height="150dp">
+		<Button android:layout_gravity="0x30" android:id="false" android:layout_marginTop="8dp" android:layout_marginBottom="12dp" android:text="Back" android:layout_marginStart="20dp" android:layout_marginEnd="20dp" style="resourceId:0x7f12031c" />
+	</FrameLayout>
+</FrameLayout>

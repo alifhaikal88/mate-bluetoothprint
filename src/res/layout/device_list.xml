@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:theme="resourceId:0x7f12002b" android:orientation="1" android:background="ffffff" android:layout_width="-1" android:layout_height="-1">
+	<TextView android:textSize="18sp" android:textColor="000" android:background="e0e0e0" android:padding="15dp" android:layout_width="-1" android:layout_height="-2" android:text="Paired devices" />
+	<RelativeLayout android:id="false" android:background="cfd8dc" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="10dp">
+		<TextView android:padding="15dp" android:layout_width="-1" android:layout_height="-2" android:text="Refresh list after adding new printer" android:layout_toLeftOf="false" />
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:foreground="{2:16843534}" android:tint="000" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="res/drawable/ic_refresh.xml" />
+	</RelativeLayout>
+	<ListView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0dp" android:layout_weight="{4:1065353216}" />
+	<TextView android:textSize="18sp" android:textColor="000" android:id="false" android:background="e0e0e0" android:padding="15dp" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:text="Other available devices" />
+	<ListView android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0dp" android:stackFromBottom="true" android:layout_weight="{4:1073741824}" />
+	<RelativeLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2">
+		<androidx.appcompat.widget.AppCompatImageView android:id="false" android:padding="5dp" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:foreground="{2:16843534}" android:tint="000" android:layout_centerVertical="true" android:layout_marginStart="10dp" app:srcCompat="res/drawable/ic_settings.xml" />
+		<Button android:id="false" android:padding="10dp" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_margin="10dp" android:text="Add new printer" android:layout_toEndOf="false" />
+		<Button android:id="false" android:padding="10dp" android:layout_width="-1" android:layout_height="-2" android:layout_margin="10dp" android:text="SCAN PRINTERS" android:layout_toEndOf="false" />
+	</RelativeLayout>
+</LinearLayout>

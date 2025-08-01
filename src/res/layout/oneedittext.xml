@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:theme="resourceId:0x7f12002b" android:background="res/drawable/dialog_background.xml" android:layout_width="-1" android:layout_height="-2">
+	<LinearLayout android:orientation="1" android:padding="10dp" android:layout_width="-1" android:layout_height="-2">
+		<RelativeLayout android:layout_width="-1" android:layout_height="50dp">
+			<TextView android:gravity="0x11" android:id="false" android:layout_width="-1" android:layout_height="-2" android:text="Page Size" android:layout_centerInParent="true" style="resourceId:0x7f12010f" />
+		</RelativeLayout>
+		<TableLayout android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="20dp" android:layout_marginRight="20dp">
+			<TableRow android:layout_width="-1" android:layout_height="-2">
+				<EditText android:gravity="0x1" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="5dp" android:layout_weight="{4:1065353216}" style="resourceId:0x7f120333" />
+			</TableRow>
+		</TableLayout>
+		<TextView android:textColor="000" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="5dp" android:layout_marginBottom="5dp" android:layout_marginStart="10dp" android:layout_marginEnd="10dp" />
+		<LinearLayout android:gravity="0x11" android:orientation="0" android:paddingLeft="20dp" android:paddingRight="20dp" android:layout_width="-1" android:layout_height="65dp" android:weightSum="{4:1073741824}">
+			<Button android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginRight="5dp" android:text="Ok" android:layout_weight="{4:1065353216}" />
+			<Button android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:text="Cancel" android:layout_weight="{4:1065353216}" />
+		</LinearLayout>
+	</LinearLayout>
+</ScrollView>

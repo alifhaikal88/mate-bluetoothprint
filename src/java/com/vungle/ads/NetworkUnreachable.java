@@ -1,0 +1,24 @@
+/*
+ * Decompiled with CFR 0.0.
+ * 
+ * Could not load the following classes:
+ *  java.lang.Integer
+ *  java.lang.String
+ *  kotlin.Metadata
+ *  kotlin.jvm.internal.DefaultConstructorMarker
+ */
+package com.vungle.ads;
+
+import com.vungle.ads.VungleError;
+import com.vungle.ads.internal.protos.Sdk;
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+
+@Metadata(d1={"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0018\u00002\u00020\u0001B\u0005\u00a2\u0006\u0002\u0010\u0002\u00a8\u0006\u0003"}, d2={"Lcom/vungle/ads/NetworkUnreachable;", "Lcom/vungle/ads/VungleError;", "()V", "vungle-ads_release"}, k=1, mv={1, 7, 1}, xi=48)
+public final class NetworkUnreachable
+extends VungleError {
+    public NetworkUnreachable() {
+        super(10033, Sdk.SDKError.Reason.API_REQUEST_ERROR, "Config: Network Unreachable", null, null, null, 56, null);
+    }
+}
+

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+	<item android:state_focused="true" android:state_pressed="false" android:drawable="0796b" />
+	<item android:state_pressed="true" android:drawable="09688" />
+	<item android:drawable="323232" />
+</selector>

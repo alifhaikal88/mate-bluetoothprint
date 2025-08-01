@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.mbridge.msdk.video.dynview.widget.MBridgeRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="0x10" android:layout_gravity="0x50" android:id="false" android:visibility="1" android:layout_width="-1" android:layout_height="80dp">
+	<com.mbridge.msdk.video.dynview.widget.ObservableScrollView android:id="false" android:scrollbars="0x0" android:layout_width="0dp" android:layout_height="-1" android:layout_toRightOf="false" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+	<TextView android:textStyle="0x1" android:gravity="0x11" android:id="false" android:background="res/drawable/mbridge_reward_shape_mf_selector.xml" android:paddingLeft="10dp" android:paddingRight="10dp" android:visibility="1" android:layout_width="-2" android:layout_height="-1" />
+</com.mbridge.msdk.video.dynview.widget.MBridgeRelativeLayout>

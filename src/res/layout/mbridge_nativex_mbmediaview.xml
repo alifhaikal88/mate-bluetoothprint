@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="false" android:background="000" android:layout_width="-1" android:layout_height="-2">
+	<RelativeLayout android:id="false" android:visibility="1" android:layout_width="-1" android:layout_height="-1" android:layout_centerInParent="true" />
+	<com.mbridge.msdk.videocommon.view.MyImageView android:id="false" android:visibility="1" android:layout_width="-1" android:layout_height="-2" android:scaleType="1" android:layout_centerInParent="true" />
+	<RelativeLayout android:gravity="0x11" android:id="false" android:visibility="1" android:layout_width="-1" android:layout_height="-1">
+		<com.mbridge.msdk.nativex.view.WindVaneWebViewForNV android:id="false" android:background="ff00" android:visibility="1" android:clickable="false" android:layout_width="-1" android:layout_height="-1" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+	</RelativeLayout>
+	<ProgressBar android:id="false" android:visibility="2" android:layout_width="60dp" android:layout_height="60dp" android:layout_centerInParent="true" style="{2:16842874}" />
+</RelativeLayout>

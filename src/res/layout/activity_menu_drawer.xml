@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="false" android:fitsSystemWindows="true" android:layout_width="-1" android:layout_height="-1">
+	<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="-1" android:layout_height="-1">
+		<com.google.android.material.appbar.AppBarLayout android:theme="resourceId:0x7f120215" android:layout_width="-1" android:layout_height="-2">
+			<include layout="res/layout/toolbar.xml" />
+		</com.google.android.material.appbar.AppBarLayout>
+		<include layout="res/layout/activity_overview.xml" />
+	</androidx.coordinatorlayout.widget.CoordinatorLayout>
+	<com.google.android.material.navigation.NavigationView android:layout_gravity="0x800003" android:id="false" android:fitsSystemWindows="false" android:layout_width="-2" android:layout_height="-1" app:headerLayout="res/layout/include_drawer_header.xml" app:itemIconTint="666666" app:itemTextColor="263238" app:menu="res/menu/main.xml" />
+</androidx.drawerlayout.widget.DrawerLayout>

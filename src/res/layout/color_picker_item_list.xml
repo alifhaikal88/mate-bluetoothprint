@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-2" android:layout_height="-2">
+	<View android:id="false" android:background="resourceId:0x106000b" android:layout_width="40dp" android:layout_height="50dp" android:layout_alignParentTop="true" />
+</RelativeLayout>

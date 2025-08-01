@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="0" android:background="resourceId:0x106000b" android:layout_width="-1" android:layout_height="50dp">
+	<FrameLayout android:id="false" style="resourceId:0x7f120158">
+		<ImageView android:id="false" style="resourceId:0x7f120158" />
+		<FrameLayout android:id="false" android:layout_width="-2" android:layout_height="-2" />
+	</FrameLayout>
+	<RelativeLayout android:layout_width="-2" android:layout_height="-2">
+		<LinearLayout android:gravity="0x10" android:orientation="1" android:id="false" android:layout_width="-2" android:layout_height="-1" android:layout_marginLeft="4dp" android:layout_marginRight="4dp" android:layout_toLeftOf="false" android:layout_alignParentLeft="true" android:layout_toStartOf="false" android:layout_alignParentStart="true" android:layout_marginHorizontal="4dp">
+			<TextView android:textSize="13sp" android:id="false" android:layout_height="15dp" android:layout_marginTop="2dp" style="resourceId:0x7f12032e" />
+			<TextView android:textSize="10sp" android:gravity="0x11" android:id="false" android:layout_height="15dp" android:layout_marginTop="2dp" style="resourceId:0x7f12032d" />
+			<TextView android:textSize="10sp" android:gravity="0x11" android:id="false" android:layout_width="25dp" android:layout_height="15dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" style="resourceId:0x7f12032c" />
+		</LinearLayout>
+		<FrameLayout android:id="false" android:layout_width="96dp" android:layout_height="-1" android:layout_toLeftOf="false" android:layout_toStartOf="false" />
+		<Button android:textSize="12sp" android:id="false" android:background="4285f4" android:layout_width="74dp" android:layout_height="-1" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" style="resourceId:0x7f120325" />
+	</RelativeLayout>
+</LinearLayout>

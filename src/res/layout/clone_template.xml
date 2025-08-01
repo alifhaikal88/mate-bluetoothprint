@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:theme="resourceId:0x7f12002b" android:layout_width="-1" android:layout_height="-2" app:cardBackgroundColor="resourceId:0x106000b" app:cardCornerRadius="7dp" app:cardElevation="3dp" app:cardUseCompatPadding="true">
+	<ScrollView android:layout_width="-1" android:layout_height="-1">
+		<LinearLayout android:orientation="1" android:background="ffffff" android:padding="10dp" android:layout_width="-1" android:layout_height="-2">
+			<RelativeLayout android:layout_width="-1" android:layout_height="-2">
+				<TextView android:layout_width="-1" android:layout_height="-2" android:text="Clone Receipt" style="resourceId:0x7f12010f" />
+			</RelativeLayout>
+			<TableLayout android:layout_width="-1" android:layout_height="-2">
+				<TableRow android:layout_width="-1" android:layout_height="-2" android:layout_margin="5dp">
+					<TextView android:gravity="0x3" android:layout_width="-2" android:layout_height="-2" android:text="Title" />
+					<EditText android:gravity="0x3" android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:singleLine="true" android:maxLength="35" android:layout_weight="{4:1065353216}" android:inputType="0x21" style="resourceId:0x7f120333" />
+				</TableRow>
+			</TableLayout>
+			<LinearLayout android:orientation="0" android:padding="10dp" android:layout_width="-1" android:layout_height="-2" android:weightSum="{4:1073741824}">
+				<Button android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginRight="5dp" android:text="Ok" android:layout_weight="{4:1065353216}" />
+				<Button android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="5dp" android:text="Cancel" android:layout_weight="{4:1065353216}" />
+			</LinearLayout>
+		</LinearLayout>
+	</ScrollView>
+</androidx.cardview.widget.CardView>

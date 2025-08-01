@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="f2f2f2" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:gravity="0x11" android:orientation="1" android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_alignParentTop="true">
+		<View android:id="false" android:background="37474f" android:layout_width="-1" android:layout_height="5dp" android:layout_alignParentTop="true" />
+		<androidx.cardview.widget.CardView android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_centerInParent="true" app:cardCornerRadius="2dp" app:cardElevation="2dp" app:cardUseCompatPadding="true">
+			<LinearLayout android:orientation="1" android:id="false" android:layout_width="-2" android:layout_height="-2" />
+		</androidx.cardview.widget.CardView>
+		<View android:id="false" android:background="37474f" android:layout_width="-1" android:layout_height="5dp" android:layout_below="false" />
+	</RelativeLayout>
+	<RelativeLayout android:id="false" android:padding="10dp" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_below="false">
+		<androidx.appcompat.widget.AppCompatImageButton android:gravity="0x10" android:id="false" android:background="{2:16843534}" android:layout_width="30dp" android:layout_height="30dp" android:layout_marginLeft="10dp" android:tint="263238" app:srcCompat="res/drawable/ic_settings.xml" />
+		<androidx.appcompat.widget.AppCompatImageButton android:gravity="0x10" android:id="false" android:background="{2:16843534}" android:layout_width="30dp" android:layout_height="30dp" android:layout_marginLeft="15dp" android:tint="263238" android:layout_toRightOf="false" app:srcCompat="res/drawable/ic_paper_scroll.xml" />
+	</RelativeLayout>
+	<LinearLayout android:layout_gravity="0x11" android:orientation="1" android:id="false" android:layout_width="-1" android:layout_height="-1" android:layout_margin="15dp" android:layout_above="false" android:layout_below="false" android:layout_centerInParent="true" />
+	<EditText android:gravity="0x3" android:id="false" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:layout_margin="15dp" android:layout_above="false" android:layout_below="false" android:layout_centerInParent="true" style="resourceId:0x7f120325" />
+	<RelativeLayout android:id="false" android:layout_width="-1" android:layout_height="-2" android:layout_margin="15dp" android:layout_alignParentBottom="true">
+		<RadioGroup android:gravity="0x10" android:orientation="0" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_alignParentLeft="true">
+			<RadioButton android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="5dp" android:checked="true" android:text="Image" android:layout_weight="{4:1065353216}" style="resourceId:0x7f12011c" />
+			<RadioButton android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="5dp" android:text="Text" android:layout_weight="{4:1065353216}" style="resourceId:0x7f12011c" />
+		</RadioGroup>
+		<LinearLayout android:orientation="1" android:id="false" android:background="{2:16843534}" android:padding="5dp" android:clickable="true" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="10dp" android:layout_toLeftOf="false">
+			<androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x1" android:layout_width="30dp" android:layout_height="30dp" android:tint="263238" app:srcCompat="res/drawable/ic_edit.xml" />
+			<TextView android:textSize="12sp" android:layout_gravity="0x1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="Edit" />
+		</LinearLayout>
+		<LinearLayout android:orientation="0" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_alignParentRight="true" android:layout_alignParentEnd="true">
+			<View android:id="false" android:background="cccccc" android:layout_width="1dp" android:layout_height="55dp" />
+			<androidx.cardview.widget.CardView android:layout_gravity="0x10" android:id="false" android:layout_width="-2" android:layout_height="55dp" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:layout_centerVertical="true" app:cardBackgroundColor="resourceId:0x106000b" app:cardCornerRadius="3dp" app:cardElevation="2dp">
+				<com.balysv.materialripple.MaterialRippleLayout android:layout_width="-1" android:layout_height="-2" style="resourceId:0x7f12012d">
+					<androidx.appcompat.widget.AppCompatImageView android:gravity="0x11" android:id="false" android:layout_width="45dp" android:layout_height="45dp" android:layout_margin="5dp" android:tint="7cb342" app:srcCompat="res/drawable/arrow_right_bold_outline.xml" />
+				</com.balysv.materialripple.MaterialRippleLayout>
+			</androidx.cardview.widget.CardView>
+			<androidx.appcompat.widget.AppCompatImageView android:id="false" android:background="{2:16843534}" android:visibility="2" android:layout_width="40dp" android:layout_height="40dp" android:layout_margin="10dp" android:tint="263238" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_printer.xml" />
+		</LinearLayout>
+	</RelativeLayout>
+</RelativeLayout>

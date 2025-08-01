@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:background="f2f2f2" android:layout_width="-1" android:layout_height="-1">
+	<RelativeLayout android:orientation="0" android:id="false" android:background="334249" android:padding="5dp" android:layout_width="-1" android:layout_height="55dp">
+		<androidx.appcompat.widget.AppCompatImageButton android:id="false" android:background="{2:16843534}" android:layout_width="35dp" android:layout_height="35dp" android:layout_alignParentLeft="true" android:layout_centerVertical="true" app:srcCompat="res/drawable/ic_arrow_back.xml" />
+		<TextView android:textSize="20sp" android:textStyle="0x1" android:textColor="ffffff" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:text="Stats" android:layout_toLeftOf="false" android:layout_toRightOf="false" android:layout_centerVertical="true" />
+		<TextView android:id="false" android:paddingLeft="15dp" android:paddingRight="15dp" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:layout_alignParentRight="true" android:layout_centerHorizontal="true" android:layout_alignParentEnd="true" app:drawableRightCompat="res/drawable/arrow_down_bold.xml" style="resourceId:0x7f120344" />
+	</RelativeLayout>
+	<TextView android:textStyle="0x1" android:gravity="0x11" android:layout_gravity="0x11" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginTop="10dp" />
+	<androidx.cardview.widget.CardView android:layout_width="-1" android:layout_height="80dp" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" app:cardBackgroundColor="3a9f4" app:cardCornerRadius="6dp" app:cardElevation="2dp" app:cardUseCompatPadding="true">
+		<LinearLayout android:gravity="0x11" android:layout_gravity="0x11" android:orientation="0" android:layout_width="-1" android:layout_height="-2">
+			<androidx.appcompat.widget.AppCompatImageView android:background="{2:16843534}" android:layout_width="35dp" android:layout_height="35dp" android:tint="ffffff" app:srcCompat="res/drawable/ic_receipt.xml" />
+			<TextView android:textSize="35sp" android:textStyle="0x1" android:textColor="resourceId:0x106000b" android:id="false" android:layout_width="-2" android:layout_height="-2" android:layout_margin="10dp" app:fontFamily="sans-serif-medium" />
+		</LinearLayout>
+	</androidx.cardview.widget.CardView>
+	<ScrollView android:layout_width="-1" android:layout_height="-1">
+		<androidx.cardview.widget.CardView android:layout_width="-1" android:layout_height="-2" android:layout_margin="10dp" app:cardCornerRadius="6dp" app:cardElevation="2dp" app:cardUseCompatPadding="true">
+			<LinearLayout android:orientation="1" android:id="false" android:layout_width="-1" android:layout_height="-2" />
+		</androidx.cardview.widget.CardView>
+	</ScrollView>
+</LinearLayout>
